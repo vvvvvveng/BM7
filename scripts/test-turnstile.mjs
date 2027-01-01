@@ -10,13 +10,7 @@ fs.mkdirSync(SHOT_DIR, { recursive: true });
 
 const log = (...a) => console.log(new Date().toISOString().slice(11, 19), ...a);
 
-async function launch(name, opts) {
-  const browser = await chromium.launch(opts);
-  log("launched", name);
-  return browser;
-}
-
-async function tryOnce(browserType, browser) {
+async function tryOnce(mode, browser) {
   const ctx = await browser.newContext({
     viewport: { width: 1280, height: 900 },
     locale: "zh-CN",
@@ -47,13 +41,26 @@ async function tryOnce(browserType, browser) {
 
   await page.goto(PAGE_URL, { waitUntil: "domcontentloaded", timeout: 60000 });
   log("page loaded:", await page.title());
+  await page.waitForTimeout(2500);
 
-  const deadline = Date.now() + 100000;
+  // 关掉站点公告 / 使用协议之类的弹层
+  for (let i = 0; i < 4; i++) {
+    const btn = page.getByRole("button", { name: /我知道了|我已阅读并同意/ }).first();
+    if (await btn.count().catch(() => 0)) {
+      await btn.click({ timeout: 3000 }).catch(() => {});
+      log("dismissed dialog", i);
+      await page.waitForTimeout(800);
+    } else break;
+  }
+
+  const deadline = Date.now() + 110000;
   let clicks = 0;
+  let ticks = 0;
   while (Date.now() < deadline && !resp) {
-    // 找 Turnstile iframe 并点一下
+    ticks++;
     const iframe = page.locator('iframe[src*="challenges.cloudflare.com"]').first();
-    if (await iframe.count()) {
+    const has = await iframe.count().catch(() => 0);
+    if (has) {
       const box = await iframe.boundingBox().catch(() => null);
       if (box) {
         await page.mouse.click(box.x + 30, box.y + box.height / 2).catch(() => {});
@@ -61,13 +68,21 @@ async function tryOnce(browserType, browser) {
         log("clicked turnstile", clicks, JSON.stringify(box));
       }
     }
+    if (ticks % 6 === 1) {
+      const info = await page
+        .evaluate(() => ({
+          frames: [...document.querySelectorAll("iframe")].map((f) => f.src.slice(0, 80)),
+          text: document.body.innerText.replace(/\s+/g, " ").slice(0, 200),
+        }))
+        .catch(() => null);
+      log("state:", JSON.stringify(info));
+    }
     await page.waitForTimeout(2500);
   }
-  await page.screenshot({ path: `${SHOT_DIR}/${browserType}.png` }).catch(() => {});
-  log(browserType, "clicks:", clicks, "resp:", resp ? resp.status : "none");
+  await page.screenshot({ path: `${SHOT_DIR}/${mode}.png` }).catch(() => {});
+  log(mode, "clicks:", clicks, "resp:", resp ? resp.status : "none");
 
   if (resp && resp.status === 200) {
-    // 再测：不带 token 直接请求下一条规则，看会话是否被服务端记住
     const r2 = await page.evaluate(async () => {
       const r = await fetch("/api/rule-manifest", {
         method: "POST",
@@ -89,14 +104,14 @@ async function tryOnce(browserType, browser) {
 const mode = process.env.BROWSER_MODE || "chromium";
 let browser;
 try {
-  if (mode === "chrome") {
-    browser = await launch(mode, { channel: "chrome", headless: false, args: ["--no-sandbox"] });
-  } else {
-    browser = await launch(mode, {
-      headless: false,
-      args: ["--no-sandbox", "--disable-blink-features=AutomationControlled"],
-    });
-  }
+  browser =
+    mode === "chrome"
+      ? await chromium.launch({ channel: "chrome", headless: false, args: ["--no-sandbox"] })
+      : await chromium.launch({
+          headless: false,
+          args: ["--no-sandbox", "--disable-blink-features=AutomationControlled"],
+        });
+  log("launched", mode);
   const r = await tryOnce(mode, browser);
   console.log("RESULT", JSON.stringify({ mode, ok: !!r && r.status === 200, status: r ? r.status : 0 }));
 } catch (e) {
