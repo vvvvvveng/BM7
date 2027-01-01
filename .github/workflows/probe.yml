@@ -13,11 +13,15 @@ jobs:
     steps:
       - name: probe
         run: |
-          echo "== index headers"
-          curl -sS -m 20 -D - -o /dev/null https://magicrule.pages.dev/data/index/Surge.json
-          echo "== clients headers"
-          curl -sS -m 20 -D - -o /dev/null https://magicrule.pages.dev/data/meta/clients.json
-          echo "== home"
-          curl -sS -m 20 -D - -o /dev/null https://magicrule.pages.dev/
-          echo "== body head"
-          curl -sS -m 20 https://magicrule.pages.dev/data/index/Surge.json | head -c 200
+          echo "== index with browser UA + referer"
+          curl -sS -m 20 -o /dev/null -w '%{http_code}\n' -A 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36' -e 'https://magicrule.pages.dev/' https://magicrule.pages.dev/data/index/Surge.json
+          echo "== index http1.1"
+          curl -sS -m 20 --http1.1 -o /dev/null -w '%{http_code}\n' https://magicrule.pages.dev/data/index/Surge.json
+          echo "== index other clients"
+          for c in Loon Mihomo Stash Egern QuantumultX; do curl -sS -m 20 -o /dev/null -w "$c:%{http_code}\n" https://magicrule.pages.dev/data/index/$c.json; done
+          echo "== artifact"
+          curl -sS -m 20 -o /dev/null -w 'artifact:%{http_code} %{size_download}\n' https://magicrule.pages.dev/data/_shared/artifacts/Adobe_rules_ed1765ba6915a3c9.list
+          echo "== capabilities"
+          curl -sS -m 20 -o /dev/null -w 'caps:%{http_code}\n' https://magicrule.pages.dev/data/meta/capabilities.json
+          echo "== index body"
+          curl -sS -m 20 https://magicrule.pages.dev/data/index/Surge.json | head -c 120
