@@ -1,0 +1,38 @@
+{
+  "clients": [
+    "Surge",
+    "QuantumultX",
+    "Loon",
+    "Egern",
+    "Stash",
+    "Mihomo"
+  ],
+  "rules": [
+    "Advertising",
+    "Apple",
+    "Cloudflare",
+    "Discord",
+    "DouYin",
+    "Facebook",
+    "GitHub",
+    "GitLab",
+    "Global",
+    "Google",
+    "Hijacking",
+    "Instagram",
+    "MeiTuan",
+    "Microsoft",
+    "NetEaseMusic",
+    "Notion",
+    "OpenAI",
+    "PayPal",
+    "Spotify",
+    "Telegram",
+    "TestFlight",
+    "TikTok",
+    "Twitter",
+    "Whatsapp",
+    "XiaoMi",
+    "YouTube"
+  ]
+}
