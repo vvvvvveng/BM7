@@ -1,0 +1,23 @@
+name: probe
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/probe.yml"
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: probe
+        run: |
+          echo "== index headers"
+          curl -sS -m 20 -D - -o /dev/null https://magicrule.pages.dev/data/index/Surge.json
+          echo "== clients headers"
+          curl -sS -m 20 -D - -o /dev/null https://magicrule.pages.dev/data/meta/clients.json
+          echo "== home"
+          curl -sS -m 20 -D - -o /dev/null https://magicrule.pages.dev/
+          echo "== body head"
+          curl -sS -m 20 https://magicrule.pages.dev/data/index/Surge.json | head -c 200
