@@ -14,6 +14,10 @@ jobs:
           node-version: "20"
       - run: npm i playwright@1.49.1
       - run: npx playwright install --with-deps chromium
+      - name: curl check
+        run: |
+          curl -sS -m 20 -o /dev/null -w 'index:%{http_code}\n' https://magicrule.pages.dev/data/index/Surge.json
+          curl -sS -m 20 -o /dev/null -w 'home:%{http_code}\n' https://magicrule.pages.dev/
       - name: Test with chromium
         run: xvfb-run -a node scripts/test-turnstile.mjs
         env:

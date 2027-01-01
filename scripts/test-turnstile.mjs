@@ -34,6 +34,10 @@ async function tryOnce(mode, browser) {
       log("MANIFEST RESPONSE", r.status(), body.slice(0, 200));
     }
   });
+  page.on("response", (r) => {
+    if (r.status() >= 400) log("HTTP", r.status(), r.url().slice(0, 120));
+  });
+  page.on("requestfailed", (r) => log("REQFAIL", r.url().slice(0, 120), r.failure() && r.failure().errorText));
   page.on("console", (m) => {
     const t = m.text();
     if (/turnstile|error|失败/i.test(t)) log("console:", t.slice(0, 200));
