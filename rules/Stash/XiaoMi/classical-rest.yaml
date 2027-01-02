@@ -1,0 +1,10 @@
+# NAME: XiaoMi
+# AUTHOR: MagicRule
+# REPO: https://magicrule.pages.dev
+# UPDATED: 2026-11-28 18:17:48
+# BEHAVIOR: classical
+# PROCESS-NAME: 2
+
+payload:
+- 'PROCESS-NAME,com.xiaomi.mibrain.speech'
+- 'PROCESS-NAME,小米云服务.exe'

@@ -1,1 +1,85 @@
-{"generated_at":"2026-12-30T21:57:35.126040+00:00","client":"Surge","rule":"Google","rule_updated_at":"2026-12-31T05:57:31+08:00","source_rule_updated_at":"2026-12-30T21:56:05.355999+00:00","type_counts":{"DOMAIN-SUFFIX":982,"DOMAIN-KEYWORD":7,"IP-CIDR":2,"PROCESS-NAME":4,"DOMAIN":257},"total_line_count":1252,"artifacts":[{"key":"rules","label":"完整规则","ext":"list","url":"https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_0804a8c31c599a1e.list","binary":false,"role":"full","recommended":false,"empty":false,"updated_at":"2026-12-31T05:57:31+08:00","dedupe":{"mode":"standard_header_normalized","fingerprint":"c12fe7b56ed3816214e8ba22fe9f8788b42e3cde321d21d0cdd627a0ea50d558","bytes_sha256":"3c860ca8992bd614d980b42ec6f54d68154844bbda13fa6df58185fc04099af8","semantic_sha256":"4e81320f5a928c193d1ba536670c686f509e7d44154fc05e8e1231d16d8696a1","normalized_header_lines":4,"shared":true}},{"key":"domain-set","label":"DOMAIN-SET","ext":"list","url":"https://magicrule.pages.dev/data/_shared/artifacts/Google_domain-set_db8a3b429bbb3398.list","binary":false,"role":"domain-set","recommended":true,"empty":false,"updated_at":"2026-12-31T05:57:31+08:00","dedupe":{"mode":"standard_header_normalized","fingerprint":"44ac16944f23bf511180b24a594e85172e348524d5c940ecff27a051d061fc47","bytes_sha256":"c2a3792f7c50bc52f1500c90c2e451ae3bcb671ac958feefe43a5741995655ea","semantic_sha256":"71fe3cf03b3e2c4bacecbc2e8ea35c29caa0e42c46ec4ac9b4e0074a75c3876b","normalized_header_lines":4,"shared":true}},{"key":"rule-set","label":"RULE-SET","ext":"list","url":"https://magicrule.pages.dev/data/_shared/artifacts/Google_rule-set_071cb6b4c228b0c4.list","binary":false,"role":"rule-set","recommended":true,"empty":false,"updated_at":"2026-12-31T05:57:31+08:00","dedupe":{"mode":"standard_header_normalized","fingerprint":"7af61cd5d993c8c85e48f6722de642d3fe4bc76b7fd72f6b70c3d2dd9d54fd3f","bytes_sha256":"4890611797dbebe4722943654232ce9b46c85e70963f400b16ae0f8275a28084","semantic_sha256":"f5129a18d8c127964411ecd3e176d676db2c60edb866d15036503351409e701b","normalized_header_lines":4,"shared":true}}],"description":"不含有Youtube分流规则","providers":["https://github.com/v2fly/domain-list-community","https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml","https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list","https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Google.yaml","https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list","https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt","https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt","https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list"],"__rule_updated_at":"2026-12-31T05:57:31+08:00","__cached_at":"2027-01-01T06:15:02.939Z"}
+{
+  "generated_at": "2026-12-31T22:49:17.072386+00:00",
+  "client": "Surge",
+  "rule": "Google",
+  "rule_updated_at": "2027-01-01T06:49:12+08:00",
+  "source_rule_updated_at": "2026-12-30T21:56:05.355999+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 982,
+    "DOMAIN-KEYWORD": 7,
+    "IP-CIDR": 2,
+    "PROCESS-NAME": 4,
+    "DOMAIN": 257
+  },
+  "total_line_count": 1252,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_0804a8c31c599a1e.list",
+      "binary": false,
+      "role": "full",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:12+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "c12fe7b56ed3816214e8ba22fe9f8788b42e3cde321d21d0cdd627a0ea50d558",
+        "bytes_sha256": "ae99c9eccddb55ee3c224de6e7b92a417d970bcf199ddba7422934e23c86c67b",
+        "semantic_sha256": "4e81320f5a928c193d1ba536670c686f509e7d44154fc05e8e1231d16d8696a1",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-set",
+      "label": "DOMAIN-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_domain-set_db8a3b429bbb3398.list",
+      "binary": false,
+      "role": "domain-set",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:12+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "44ac16944f23bf511180b24a594e85172e348524d5c940ecff27a051d061fc47",
+        "bytes_sha256": "104b1c45a0aab2bd21dce83ed93e0ef40f0d35800d6fc2841d4bcbd1425a1604",
+        "semantic_sha256": "71fe3cf03b3e2c4bacecbc2e8ea35c29caa0e42c46ec4ac9b4e0074a75c3876b",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "rule-set",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_rule-set_071cb6b4c228b0c4.list",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:12+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "7af61cd5d993c8c85e48f6722de642d3fe4bc76b7fd72f6b70c3d2dd9d54fd3f",
+        "bytes_sha256": "e8ed4e92822fc5945d6bbe2c9ac72628b706745b0bd0e52db7ba468c06c9a154",
+        "semantic_sha256": "f5129a18d8c127964411ecd3e176d676db2c60edb866d15036503351409e701b",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "不含有Youtube分流规则",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Google.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt",
+    "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list"
+  ]
+}

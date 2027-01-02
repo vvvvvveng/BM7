@@ -1,25 +1,50 @@
-# BM7
+# MagicRule 规则集
 
-magicrule（<https://magicrule.pages.dev>）规则集的 GitHub 镜像。
+[magicrule.pages.dev](https://magicrule.pages.dev) 规则集的每日镜像。
+
+- 在线目录：<https://vvvvvveng.github.io/BM7/>
+- 覆盖客户端：Surge、Quantumult X、Loon、Egern、Stash、Mihomo
+- 覆盖规则：26 条（去广告、Apple、Telegram、YouTube、OpenAI、GitHub……）
+
+规则内容全部取自 magicrule.pages.dev，每日自动同步。
+
+## 规则地址
+
+```
+https://vvvvvveng.github.io/BM7/rules/<客户端>/<规则名>/<文件名>.<扩展名>
+```
+
+示例：
+
+| 用途 | 地址 |
+|---|---|
+| Surge · 去广告（完整规则） | <https://vvvvvveng.github.io/BM7/rules/Surge/Advertising/rules.list> |
+| Surge · 去广告 DOMAIN-SET | <https://vvvvvveng.github.io/BM7/rules/Surge/Advertising/domain-set.list> |
+| Surge · 去广告 MITM 模块 | <https://vvvvvveng.github.io/BM7/rules/Surge/Advertising/mitm.sgmodule> |
+| Loon · 去广告 | <https://vvvvvveng.github.io/BM7/rules/Loon/Advertising/rules.list> |
+| Quantumult X · 去广告 | <https://vvvvvveng.github.io/BM7/rules/QuantumultX/Advertising/rules.list> |
+| Egern · 去广告 | <https://vvvvvveng.github.io/BM7/rules/Egern/Advertising/rules.yaml> |
+| Stash · 去广告 | <https://vvvvvveng.github.io/BM7/rules/Stash/Advertising/classical.yaml> |
+| Mihomo · 去广告 | <https://vvvvvveng.github.io/BM7/rules/Mihomo/Advertising/classical.yaml> |
+
+各客户端常见的文件名（`<key>`）：
+
+| key | 说明 |
+|---|---|
+| `rules` | 完整规则（推荐） |
+| `domain-set` / `domain` / `domain-mrs` | 域名集合 |
+| `rule-set` / `classical` / `classical-rest` | 规则集 / 传统规则 |
+| `ipcidr` / `ipcidr-mrs` | IP 段 |
+| `mitm` | MITM 模块 / 覆写（Surge `.sgmodule`、Loon `.plugin`、QX `.snippet`、Stash `.stoverride`、Egern `.module`） |
 
 ## 目录
 
 | 路径 | 内容 |
 |---|---|
-| `config.json` | 要同步的客户端（Surge / QuantumultX / Loon / Egern / Stash / Mihomo）和规则名列表 |
-| `data/index/<Client>.json` | 站点规则目录（每个客户端一份，含全部规则的 id、名称、类型统计、更新时间） |
-| `data/manifests/<Client>/<uuid>.json` | 单条规则的清单（artifact 列表与下载地址、类型统计、总行数、更新时间） |
-| `data/artifacts/<文件>` | 规则正文（`.list` / `.yaml` / `.mrs` / `.srs` 等，共 283 个） |
-| `scripts/sync_via_gab.py` | 抓取脚本：经 GoAndBypassCloudflare 解 Turnstile → `POST /api/rule-manifest` |
-| `scripts/fetch_artifacts.py` | 按清单里的地址下载规则正文 |
-
-## 当前进度
-
-- 6 个客户端 × 26 条规则 = **156 条清单**，全部抓取完成。
-- **283 个规则正文文件**全部下载完成（约 65 MB）。
-- `data/index`：6 个客户端全部抓取完成。
-
-## 说明
-
-- `/api/rule-manifest` 需要 Cloudflare Turnstile token（sitekey `0x4AAAAAAGWiY3lCyI6yeaNI`，**action 必须是 `rule_manifest`**，否则服务端 siteverify 报 `verification_failed`）。token 由 GoAndBypassCloudflare 的 Chromium 路径解出（约 7 秒），之后 14 分钟内可用会话 cookie 复用；复用浏览器解不出来，每次解 token 前要重启一次 GAB 进程。
-- 站点有 Cloudflare Pages 免费额度限制：额度用尽时整站（含静态文件）返回 **Error 1046 / HTTP 429**，UTC 0 点重置（北京时间 08:00）。下载太快也会短时返回 503，串行 + 间隔 1 秒多即可。
+| `rules/<客户端>/<规则>/` | 规则正文（可直接订阅） |
+| `data/index/<客户端>.json` | 规则目录（id、名称、类型统计、更新时间） |
+| `data/manifests/<客户端>/<uuid>.json` | 单条规则清单（文件列表、类型统计、行数、更新时间） |
+| `index.html` | 在线目录网页 |
+| `scripts/sync.py` | 同步脚本：刷新 index → 抓取变化的清单 → 下载正文 |
+| `scripts/build_site.py` | 生成 `index.html` |
+| `config.json` | 同步范围（客户端与规则名） |

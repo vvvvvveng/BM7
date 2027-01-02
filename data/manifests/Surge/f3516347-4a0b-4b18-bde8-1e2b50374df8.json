@@ -1,1 +1,116 @@
-{"generated_at":"2026-12-31T17:02:20.402899+00:00","client":"Surge","rule":"Advertising","rule_updated_at":"2027-01-01T01:00:16+08:00","source_rule_updated_at":"2026-12-31T16:43:51.365215+00:00","type_counts":{"DOMAIN":17757,"DOMAIN-KEYWORD":215,"DOMAIN-SUFFIX":243964,"IP-ASN":15,"IP-CIDR":1021,"IP-CIDR6":5,"URL-REGEX":11,"USER-AGENT":1},"total_line_count":262989,"artifacts":[{"key":"rules","label":"完整规则","ext":"list","url":"https://magicrule.pages.dev/data/_shared/artifacts/Advertising_rules_92f7f17d8451b74a.list","binary":false,"role":"full","recommended":false,"empty":false,"updated_at":"2027-01-01T01:00:01+08:00","dedupe":{"mode":"standard_header_normalized","fingerprint":"cd6818a1851227be1c351983475bb24e221b2db0e002912a8a890692c68a8ced","bytes_sha256":"c84f65428dd201ae9395caab0b2aa59ce5f89a39b683786c463cf93c863d539f","semantic_sha256":"bd97c60ebac1b556f0f4656389ecc459c09de031a6bc6bcf7d2eab7648bbabf5","normalized_header_lines":5,"shared":true}},{"key":"domain-set","label":"DOMAIN-SET","ext":"list","url":"https://magicrule.pages.dev/data/_shared/artifacts/Advertising_domain-set_5be15e1faf9dc335.list","binary":false,"role":"domain-set","recommended":true,"empty":false,"updated_at":"2027-01-01T01:00:16+08:00","dedupe":{"mode":"standard_header_normalized","fingerprint":"6990dabf54b66c7714d226feec7664c6811417552f019b54487b916384fe8753","bytes_sha256":"0f1ff28860197120cc80d139059e47852b2e010e34a1b86ce32d3721427d9e88","semantic_sha256":"71c8ce0b1d1d797769924a11c924576c0645dffd6521919a6f1f7dc9b9ef48e1","normalized_header_lines":4,"shared":true}},{"key":"rule-set","label":"RULE-SET","ext":"list","url":"https://magicrule.pages.dev/data/_shared/artifacts/Advertising_rule-set_8f2413d09c546364.list","binary":false,"role":"rule-set","recommended":true,"empty":false,"updated_at":"2027-01-01T01:00:16+08:00","dedupe":{"mode":"standard_header_normalized","fingerprint":"8383bb92d9caee55bf3d4ac3606437ff0f152d98834cb57a4328f0881e0f3b57","bytes_sha256":"ed4bb066571e2da1bcd9d3aaeced2ddff5437993495191ea04cfc9fe37f27221","semantic_sha256":"5b1a2b9a8aa95fe090f76697a7ed5b5eafce93ad1528b9b2ce4f5c1d3d814dd5","normalized_header_lines":5,"shared":true}},{"key":"mitm","label":"MITM","ext":"sgmodule","url":"https://magicrule.pages.dev/data/_shared/artifacts/Advertising_mitm_022eef96d1aeb3c8.sgmodule","binary":false,"role":null,"recommended":null,"empty":false,"updated_at":null,"dedupe":{"mode":"exact","fingerprint":"37da54e37689dead69a47e45ef386e99bc48264d2e889e12f75119e03273c93e","bytes_sha256":"5db690cec6b56fec2f46fe0648b71f9529412fea4eb00d3031276c29fd6b326e","semantic_sha256":null,"normalized_header_lines":0,"shared":true}}],"description":"可能存在部分误拦截，建议搭配放行规则进行修正。","providers":["https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyList.list","https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyListChina.list","https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list","https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/ad-domains.list","https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/video-ad.list","https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt","https://raw.githubusercontent.com/an0na/R/master/Filter/AdBlock.list","https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.list","https://raw.githubusercontent.com/scomper/surge-list/master/adblock.list","https://raw.githubusercontent.com/scomper/surge-list/master/reject.list","https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/AdReject.list","https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/Hijacking.list","https://ruleset.skk.moe/List/domainset/reject.conf","https://ruleset.skk.moe/List/ip/reject.conf","https://ruleset.skk.moe/List/non_ip/reject-drop.conf","https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf","https://ruleset.skk.moe/List/non_ip/reject.conf"],"__rule_updated_at":"2027-01-01T01:00:16+08:00","__cached_at":"2027-01-01T06:14:57.394Z"}
+{
+  "generated_at": "2027-01-01T20:31:20.623247+00:00",
+  "client": "Surge",
+  "rule": "Advertising",
+  "rule_updated_at": "2027-01-02T04:29:14+08:00",
+  "source_rule_updated_at": "2027-01-01T20:19:55.134592+00:00",
+  "type_counts": {
+    "DOMAIN": 17757,
+    "DOMAIN-KEYWORD": 215,
+    "DOMAIN-SUFFIX": 244347,
+    "IP-ASN": 15,
+    "IP-CIDR": 1021,
+    "IP-CIDR6": 5,
+    "URL-REGEX": 11,
+    "USER-AGENT": 1
+  },
+  "total_line_count": 263372,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_rules_92f7f17d8451b74a.list",
+      "binary": false,
+      "role": "full",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-02T04:28:59+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "11f3d21fcf3717b00b5fd88feb03b83728125491d0199d3313625270c422edd8",
+        "bytes_sha256": "c29eed7d07f4b92a5084de5e0c3f0461b93b3e428beb912b2aee196c1a364820",
+        "semantic_sha256": "e294bcd6c30d00f7d0e3990febab07e94fd9a1d5a1738a0c4a7a6b6ad443834c",
+        "normalized_header_lines": 5,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-set",
+      "label": "DOMAIN-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_domain-set_5be15e1faf9dc335.list",
+      "binary": false,
+      "role": "domain-set",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-02T04:29:14+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "77453447ec1d72ad7d342bf9f0a91b33dd08fa910e6c5855f16498dff8224160",
+        "bytes_sha256": "74d149bfe5dd5398f2f77f0b1feb324710310bc6124c35a7d3220a56d96754b4",
+        "semantic_sha256": "12bd89c61bd6420054045d1acd9dc9b43ce51d6848b6232007d9e973fc32c69d",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "rule-set",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_rule-set_8f2413d09c546364.list",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-02T04:29:14+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "8383bb92d9caee55bf3d4ac3606437ff0f152d98834cb57a4328f0881e0f3b57",
+        "bytes_sha256": "c83d852f0334333367366abfe9f37650e7cae263e3c8031bf234974140945ee2",
+        "semantic_sha256": "5b1a2b9a8aa95fe090f76697a7ed5b5eafce93ad1528b9b2ce4f5c1d3d814dd5",
+        "normalized_header_lines": 5,
+        "shared": true
+      }
+    },
+    {
+      "key": "mitm",
+      "label": "MITM",
+      "ext": "sgmodule",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_mitm_022eef96d1aeb3c8.sgmodule",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "933c9e9078d9f900fa6c0b2243b455404678731faeb56488802692d04602af47",
+        "bytes_sha256": "ba5d422ac6b016e8bfb8f86d5bc986cc7be206fc7dd3f57c733e42b16d2886a7",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    }
+  ],
+  "description": "可能存在部分误拦截，建议搭配放行规则进行修正。",
+  "providers": [
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyList.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyListChina.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list",
+    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/ad-domains.list",
+    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/video-ad.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt",
+    "https://raw.githubusercontent.com/an0na/R/master/Filter/AdBlock.list",
+    "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.list",
+    "https://raw.githubusercontent.com/scomper/surge-list/master/adblock.list",
+    "https://raw.githubusercontent.com/scomper/surge-list/master/reject.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/AdReject.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/Hijacking.list",
+    "https://ruleset.skk.moe/List/domainset/reject.conf",
+    "https://ruleset.skk.moe/List/ip/reject.conf",
+    "https://ruleset.skk.moe/List/non_ip/reject-drop.conf",
+    "https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf",
+    "https://ruleset.skk.moe/List/non_ip/reject.conf"
+  ]
+}

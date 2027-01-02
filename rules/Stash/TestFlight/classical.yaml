@@ -1,0 +1,11 @@
+# NAME: TestFlight
+# AUTHOR: MagicRule
+# REPO: https://magicrule.pages.dev
+# UPDATED: 2026-11-28 18:17:17
+# BEHAVIOR: classical
+# DOMAIN: 1
+# DOMAIN-KEYWORD: 1
+
+payload:
+- 'DOMAIN,testflight.apple.com'
+- 'DOMAIN-KEYWORD,testflight'
