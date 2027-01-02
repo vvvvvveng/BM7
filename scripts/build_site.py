@@ -67,6 +67,7 @@ def build_data():
             rules.append({
                 "name": rn,
                 "cn": it.get("chinese_name") or rn,
+                "icon": it.get("icon_url") or "",
                 "desc": (it.get("description") or "").strip(),
                 "updated": it.get("rule_updated_at") or "",
                 "lines": it.get("total_line_count") or 0,
@@ -85,121 +86,123 @@ HTML = r"""<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0d1117">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffffff">
 <title>MagicRule 规则集</title>
 <style>
   * { box-sizing: border-box; }
-  html { background: #0d1117; color-scheme: dark; }
+  html { background: #f6f8fa; color-scheme: light; }
   body { margin: 0; font-family: -apple-system, "PingFang SC", "Helvetica Neue", sans-serif;
-         background: #0d1117; color: #e6edf3; -webkit-text-size-adjust: 100%; }
-  header { position: relative; padding: 104px 20px 26px; text-align: center; }
-  header h1 { margin: 0 0 8px; font-size: 27px; letter-spacing: .3px; }
-  header .subtitle { position: absolute; top: 60px; right: 22px; margin: 0; color: #6e7681; font-size: 11px; }
-  header .subtitle a { color: #6e7681; text-decoration: none; border-bottom: 1px dotted #30363d; }
-  header .subtitle a:hover { color: #c9d1d9; }
-  .btn-group { position: absolute; top: 56px; left: 22px; display: flex; gap: 10px; }
+         background: #f6f8fa; color: #1f2328; -webkit-text-size-adjust: 100%; }
+  header { position: relative; padding: 84px 20px 22px; text-align: center; }
+  header h1 { margin: 0 0 8px; font-size: 26px; letter-spacing: .3px; color: #1f2328; }
+  header .subtitle { position: absolute; top: 54px; right: 22px; margin: 0; color: #656d76; font-size: 11px; }
+  header .subtitle a { color: #656d76; text-decoration: none; border-bottom: 1px dotted #d0d7de; }
+  header .subtitle a:hover { color: #1f2328; }
+  .btn-group { position: absolute; top: 50px; left: 22px; display: flex; gap: 10px; }
   .btn { display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px;
-         color: #c9d1d9; font-size: 12px; font-weight: 500; text-decoration: none;
-         background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.14);
-         border-radius: 8px; backdrop-filter: blur(8px);
-         transition: background .15s, border-color .15s, color .15s; }
-  .btn:hover { background: rgba(255,255,255,.12); border-color: rgba(255,255,255,.28); color: #fff; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
-  .stats { margin: 0 0 14px; color: #6e7681; font-size: 12px; line-height: 1.7; }
-  .stats b { color: #8b949e; font-weight: 600; }
+         color: #1f2328; font-size: 12px; font-weight: 500; text-decoration: none;
+         background: #ffffff; border: 1px solid #d0d7de;
+         border-radius: 8px; box-shadow: 0 1px 0 rgba(31,35,40,.04);
+         transition: background .15s, border-color .15s; }
+  .btn:hover { background: #f3f4f6; border-color: #afb8c1; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+  .stats { margin: 0 0 12px; color: #656d76; font-size: 12px; line-height: 1.7; }
+  .stats b { color: #1f2328; font-weight: 600; }
   .tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
   .tabs::-webkit-scrollbar { display: none; }
-  .tab { flex: 0 0 auto; padding: 7px 14px; font-size: 13px; font-weight: 600; color: #8b949e;
-         background: #161b22; border: 1px solid #30363d; border-radius: 999px; cursor: pointer;
+  .tab { flex: 0 0 auto; padding: 7px 14px; font-size: 13px; font-weight: 600; color: #1f2328;
+         background: #ffffff; border: 1px solid #d0d7de; border-radius: 999px; cursor: pointer;
          transition: all .15s; -webkit-tap-highlight-color: transparent; }
-  .tab:hover { color: #c9d1d9; border-color: #3d444d; }
-  .tab.active { color: #0d1117; background: #3fb950; border-color: #3fb950; }
-  .toolbar { margin-top: 12px; display: flex; gap: 10px; }
-  .search { flex: 1; min-width: 0; padding: 9px 14px; background: #161b22; color: #e6edf3;
-            border: 1px solid #30363d; border-radius: 8px; font-size: 16px; outline: none;
+  .tab:hover { border-color: #afb8c1; background: #f3f4f6; }
+  .tab.active { color: #ffffff; background: #1f883d; border-color: #1f883d; }
+  .toolbar { margin-top: 12px; display: flex; gap: 8px; }
+  .search { flex: 1; min-width: 0; padding: 9px 14px; background: #ffffff; color: #1f2328;
+            border: 1px solid #d0d7de; border-radius: 10px; font-size: 16px; outline: none;
             transition: border-color .15s, box-shadow .15s; }
-  .search:focus { border-color: #3fb950; box-shadow: 0 0 0 3px rgba(63,185,80,.15); }
-  .search::placeholder { color: #8b949e; }
-  .sort { padding: 9px 12px; background: #161b22; color: #e6edf3;
-          border: 1px solid #30363d; border-radius: 8px; font-size: 13px; outline: none; cursor: pointer; }
-  .sort:focus { border-color: #3fb950; }
-  .gallery { max-width: 1080px; margin: 0 auto; padding: 18px 20px 60px;
-             display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
-  .card { position: relative; display: flex; flex-direction: column; gap: 10px;
-          background: #161b22; border: 1px solid #30363d; border-radius: 12px;
-          padding: 16px 16px 14px; cursor: pointer; transition: transform .15s, border-color .15s;
-          -webkit-tap-highlight-color: transparent; }
-  .card:hover { transform: translateY(-3px); border-color: #3fb950; }
-  .card:active { transform: scale(.985); }
-  .card-top { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
-  .cn { font-size: 16px; font-weight: 700; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .en { font-size: 11px; color: #6e7681; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-        overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-  .desc { font-size: 12px; color: #8b949e; line-height: 1.5; min-height: 0;
-          display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .types { display: flex; flex-wrap: wrap; gap: 5px; }
-  .tag { padding: 1px 7px; font-size: 10px; color: #8b949e; background: rgba(110,118,129,.14);
-         border: 1px solid rgba(110,118,129,.24); border-radius: 5px; white-space: nowrap; }
-  .tag b { color: #c9d1d9; font-weight: 600; }
-  .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 8px;
-               margin-top: auto; padding-top: 2px; }
-  .lines { font-size: 11px; color: #6e7681; }
-  .lines b { color: #3fb950; font-weight: 700; font-size: 12px; }
-  .time { font-size: 10px; color: #6e7681; white-space: nowrap; }
+  .search:focus { border-color: #1f883d; box-shadow: 0 0 0 3px rgba(31,136,61,.15); }
+  .search::placeholder { color: #8c959f; }
+  .sort { padding: 9px 12px; background: #ffffff; color: #1f2328;
+          border: 1px solid #d0d7de; border-radius: 10px; font-size: 13px; outline: none; cursor: pointer; }
+  .sort:focus { border-color: #1f883d; }
+  .list { max-width: 760px; margin: 0 auto; padding: 14px 16px 50px; display: flex; flex-direction: column; gap: 10px; }
+  .row { display: flex; gap: 12px; padding: 12px 14px; background: #ffffff;
+         border: 1px solid #d0d7de; border-radius: 14px; cursor: pointer;
+         transition: border-color .15s, box-shadow .15s, transform .12s;
+         -webkit-tap-highlight-color: transparent; }
+  .row:hover { border-color: #1f883d; box-shadow: 0 2px 10px rgba(31,35,40,.08); }
+  .row:active { transform: scale(.992); }
+  .icon { flex: 0 0 auto; width: 46px; height: 46px; border-radius: 11px; overflow: hidden;
+          background: #eff1f3; display: flex; align-items: center; justify-content: center;
+          font-weight: 700; font-size: 18px; color: #ffffff; }
+  .icon img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .row-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+  .row-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .names { min-width: 0; display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; }
+  .cn { font-size: 15px; font-weight: 700; color: #1f2328; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .en { font-size: 11px; color: #8c959f; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .time { flex: 0 0 auto; font-size: 11px; color: #8c959f; white-space: nowrap; }
+  .desc { font-size: 12px; color: #656d76; line-height: 1.5;
+          display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+  .meta { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+  .tag { padding: 1px 7px; font-size: 10px; color: #57606a; background: #eff1f3;
+         border-radius: 5px; white-space: nowrap; }
+  .tag b { color: #1f2328; font-weight: 600; }
+  .lines { padding: 1px 7px; font-size: 10px; color: #1a7f37; background: #dafbe1;
+           border-radius: 5px; white-space: nowrap; font-weight: 600; }
   .chips { display: flex; gap: 6px; flex-wrap: wrap; }
   .chip { display: inline-flex; align-items: center; gap: 4px; padding: 3px 9px; font-size: 11px;
-          color: #c9d1d9; background: rgba(63,185,80,.08); border: 1px solid rgba(63,185,80,.28);
+          color: #1a7f37; background: #f0fdf4; border: 1px solid #b6e3c2;
           border-radius: 999px; cursor: pointer; transition: background .15s;
           -webkit-tap-highlight-color: transparent; }
-  .chip:hover { background: rgba(63,185,80,.2); }
-  .chip.recommended { color: #3fb950; border-color: rgba(63,185,80,.5); }
-  .modal { position: fixed; inset: 0; background: rgba(0,0,0,.72); display: none;
-           align-items: center; justify-content: center; z-index: 120; padding: 18px;
-           backdrop-filter: blur(3px); }
+  .chip:hover { background: #dafbe1; }
+  .chip.plain { color: #57606a; background: #f6f8fa; border-color: #d0d7de; }
+  .modal { position: fixed; inset: 0; background: rgba(31,35,40,.45); display: none;
+           align-items: center; justify-content: center; z-index: 120; padding: 18px; }
   .modal.open { display: flex; }
-  .modal-box { width: 100%; max-width: 560px; max-height: 84vh; overflow-y: auto;
-               background: #161b22; border: 1px solid #30363d; border-radius: 14px;
+  .modal-box { width: 100%; max-width: 520px; max-height: 84vh; overflow-y: auto;
+               background: #ffffff; border: 1px solid #d0d7de; border-radius: 14px;
                padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 12px;
-               box-shadow: 0 10px 40px rgba(0,0,0,.6); }
-  .modal-title { font-size: 17px; font-weight: 700; display: flex; justify-content: space-between;
-                 align-items: center; gap: 10px; }
-  .modal-sub { color: #6e7681; font-size: 12px; margin-top: -6px; }
-  .modal-desc { color: #c9d1d9; font-size: 13px; line-height: 1.65; white-space: pre-wrap; }
+               box-shadow: 0 12px 40px rgba(31,35,40,.22); }
+  .modal-title { font-size: 17px; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+  .modal-title .icon { width: 38px; height: 38px; border-radius: 9px; font-size: 15px; }
+  .modal-sub { color: #656d76; font-size: 12px; }
+  .modal-desc { color: #1f2328; font-size: 13px; line-height: 1.65; white-space: pre-wrap; }
   .kv { display: flex; flex-wrap: wrap; gap: 6px; }
-  .art { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: #0d1117;
-         border: 1px solid #30363d; border-radius: 10px; }
+  .art { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: #f6f8fa;
+         border: 1px solid #d0d7de; border-radius: 10px; }
   .art-main { flex: 1; min-width: 0; }
-  .art-label { font-size: 13px; font-weight: 600; }
-  .art-label .badge { margin-left: 6px; padding: 1px 6px; font-size: 10px; color: #3fb950;
-                      border: 1px solid rgba(63,185,80,.4); border-radius: 5px; font-weight: 600; }
-  .art-path { font-size: 11px; color: #6e7681; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  .art-label { font-size: 13px; font-weight: 600; color: #1f2328; }
+  .art-label .badge { margin-left: 6px; padding: 1px 6px; font-size: 10px; color: #1a7f37;
+                      background: #dafbe1; border-radius: 5px; font-weight: 600; }
+  .art-path { font-size: 11px; color: #8c959f; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
               overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .art-btns { display: flex; gap: 6px; flex: 0 0 auto; }
-  .mini { padding: 5px 10px; font-size: 12px; font-weight: 600; color: #c9d1d9; cursor: pointer;
-          background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
-          border-radius: 7px; text-decoration: none; transition: background .15s;
-          -webkit-tap-highlight-color: transparent; }
-  .mini:hover { background: rgba(255,255,255,.15); color: #fff; }
-  .mini.copy { color: #3fb950; border-color: rgba(63,185,80,.4); background: rgba(63,185,80,.1); }
+  .mini { padding: 5px 10px; font-size: 12px; font-weight: 600; color: #1f2328; cursor: pointer;
+          background: #ffffff; border: 1px solid #d0d7de; border-radius: 7px; text-decoration: none;
+          transition: background .15s; -webkit-tap-highlight-color: transparent; }
+  .mini:hover { background: #f3f4f6; }
+  .mini.copy { color: #1a7f37; border-color: #b6e3c2; background: #f0fdf4; }
+  .mini.copy:hover { background: #dafbe1; }
   .modal-close { align-self: flex-end; padding: 6px 16px; border: none; border-radius: 8px;
-                 background: rgba(255,255,255,.1); color: #e6edf3; font-size: 13px; cursor: pointer; }
-  .modal-close:hover { background: rgba(255,255,255,.2); }
+                 background: #eff1f3; color: #1f2328; font-size: 13px; cursor: pointer; }
+  .modal-close:hover { background: #e1e4e8; }
   .toast { position: fixed; left: 50%; bottom: 34px; transform: translateX(-50%) translateY(16px);
-           padding: 9px 18px; background: rgba(22,27,34,.96); color: #e6edf3; font-size: 13px;
-           border: 1px solid #30363d; border-radius: 999px; opacity: 0; pointer-events: none;
+           padding: 9px 18px; background: rgba(31,35,40,.92); color: #ffffff; font-size: 13px;
+           border-radius: 999px; opacity: 0; pointer-events: none;
            transition: opacity .2s, transform .2s; z-index: 200; }
   .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
-  footer { text-align: center; color: #484f58; font-size: 11px; line-height: 1.9; padding: 0 20px 44px; }
-  footer a { color: #6e7681; text-decoration: none; border-bottom: 1px dotted #30363d; }
+  footer { text-align: center; color: #8c959f; font-size: 11px; line-height: 1.9; padding: 0 20px 44px; }
+  footer a { color: #656d76; text-decoration: none; border-bottom: 1px dotted #d0d7de; }
   @media (max-width: 480px) {
-    header { padding: 96px 16px 22px; }
-    header h1 { font-size: 23px; }
-    header .subtitle { top: 58px; right: 16px; font-size: 10px; }
-    .btn-group { top: 54px; left: 16px; }
-    .gallery { padding: 14px 16px 50px; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
-    .card { padding: 13px 13px 11px; }
-    .cn { font-size: 15px; }
+    header { padding: 78px 16px 18px; }
+    header h1 { font-size: 22px; }
+    header .subtitle { top: 50px; right: 16px; font-size: 10px; }
+    .btn-group { top: 46px; left: 16px; }
+    .wrap { padding: 0 12px; }
+    .list { padding: 12px 12px 40px; gap: 8px; }
+    .row { padding: 11px 12px; gap: 10px; }
+    .icon { width: 42px; height: 42px; border-radius: 10px; }
   }
 </style>
 </head>
@@ -225,7 +228,7 @@ HTML = r"""<!DOCTYPE html>
   </div>
 </div>
 
-<div class="gallery" id="gallery"></div>
+<div class="list" id="list"></div>
 
 <footer id="foot"></footer>
 
@@ -238,6 +241,7 @@ HTML = r"""<!DOCTYPE html>
 const DATA = __DATA__;
 
 const state = { client: DATA.clients[0].id, q: "", sort: "default" };
+const FALLBACK_COLORS = ["#2f81f7", "#1f883d", "#8250df", "#bf3989", "#bc4c00", "#0969da", "#1a7f37", "#cf222e", "#6e7781"];
 
 function esc(s) {
   return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -255,6 +259,19 @@ function fmtTime(s) {
   return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
 }
 function absUrl(rel) { return new URL(rel, location.href).href; }
+function colorOf(name) {
+  let h = 0;
+  for (const ch of String(name)) h = (h * 31 + ch.codePointAt(0)) >>> 0;
+  return FALLBACK_COLORS[h % FALLBACK_COLORS.length];
+}
+function iconHtml(r, cls) {
+  const letter = esc((r.cn || r.name || "?").trim().charAt(0).toUpperCase());
+  const style = `background:${colorOf(r.name)}`;
+  if (r.icon) {
+    return `<div class="icon" style="${style}"><img src="${esc(r.icon)}" alt="${esc(r.cn || r.name)}" loading="lazy" onerror="this.style.display='none';this.parentNode.textContent='${letter}'"></div>`;
+  }
+  return `<div class="icon" style="${style}">${letter}</div>`;
+}
 
 function toast(msg) {
   const t = document.getElementById("toast");
@@ -296,29 +313,33 @@ function currentRules() {
 
 function render() {
   const list = currentRules();
-  const g = document.getElementById("gallery");
-  if (!list.length) { g.innerHTML = `<p style="grid-column:1/-1;color:#6e7681;font-size:13px">没有匹配的规则</p>`; return; }
-  g.innerHTML = list.map(r => {
-    const main = r.artifacts.find(a => a.recommended) || r.artifacts[0];
+  const el = document.getElementById("list");
+  if (!list.length) { el.innerHTML = `<p style="color:#656d76;font-size:13px;text-align:center;padding:24px 0">没有匹配的规则</p>`; return; }
+  el.innerHTML = list.map(r => {
     const types = Object.entries(r.types).sort((a, b) => b[1] - a[1]).slice(0, 3);
-    return `<div class="card" data-name="${esc(r.name)}">
-      <div class="card-top"><div class="cn">${esc(r.cn)}</div><div class="en">${esc(r.name)}</div></div>
-      ${r.desc ? `<div class="desc">${esc(r.desc)}</div>` : ""}
-      <div class="types">${types.map(([k, v]) => `<span class="tag">${esc(k)} <b>${v}</b></span>`).join("")}</div>
-      <div class="card-foot">
-        <span class="lines"><b>${r.lines.toLocaleString()}</b> 行</span>
-        <span class="time">🕒 ${fmtTime(r.updated).slice(5)}</span>
-      </div>
-      <div class="chips">
-        ${r.artifacts.map(a => `<span class="chip${a.recommended ? " recommended" : ""}" data-copy="${esc(a.path)}">${esc(a.label)} ⧉</span>`).join("")}
+    return `<div class="row" data-name="${esc(r.name)}">
+      ${iconHtml(r)}
+      <div class="row-main">
+        <div class="row-head">
+          <div class="names"><span class="cn">${esc(r.cn)}</span><span class="en">${esc(r.name)}</span></div>
+          <span class="time">🕒 ${fmtTime(r.updated).slice(5)}</span>
+        </div>
+        ${r.desc ? `<div class="desc">${esc(r.desc)}</div>` : ""}
+        <div class="meta">
+          <span class="lines">${r.lines.toLocaleString()} 行</span>
+          ${types.map(([k, v]) => `<span class="tag">${esc(k)} <b>${v}</b></span>`).join("")}
+        </div>
+        <div class="chips">
+          ${r.artifacts.map(a => `<span class="chip${a.recommended ? "" : " plain"}" data-copy="${esc(a.path)}">${esc(a.label)} ⧉</span>`).join("")}
+        </div>
       </div>
     </div>`;
   }).join("");
 
-  g.querySelectorAll(".chip").forEach(ch => ch.onclick = ev => {
+  el.querySelectorAll(".chip").forEach(ch => ch.onclick = ev => {
     ev.stopPropagation(); copy(absUrl(ch.dataset.copy));
   });
-  g.querySelectorAll(".card").forEach(card => card.onclick = () => openModal(card.dataset.name));
+  el.querySelectorAll(".row").forEach(row => row.onclick = () => openModal(row.dataset.name));
 }
 
 function openModal(name) {
@@ -327,14 +348,14 @@ function openModal(name) {
   if (!r) return;
   const box = document.getElementById("modalBox");
   box.innerHTML = `
-    <div class="modal-title"><span>${esc(r.cn)} <span style="color:#6e7681;font-weight:500;font-size:13px">${esc(r.name)}</span></span></div>
+    <div class="modal-title">${iconHtml(r)}<span>${esc(r.cn)} <span style="color:#8c959f;font-weight:500;font-size:13px">${esc(r.name)}</span></span></div>
     <div class="modal-sub">更新于 ${fmtTime(r.updated)} · ${r.lines.toLocaleString()} 行 · ${esc(c.label)}</div>
     ${r.desc ? `<div class="modal-desc">${esc(r.desc)}</div>` : ""}
     <div class="kv">${Object.entries(r.types).sort((a, b) => b[1] - a[1]).map(([k, v]) => `<span class="tag">${esc(k)} <b>${v}</b></span>`).join("")}</div>
     ${r.artifacts.map(a => `
       <div class="art">
         <div class="art-main">
-          <div class="art-label">${esc(a.label)}${a.recommended ? '<span class="badge">推荐</span>' : ""} <span style="color:#6e7681;font-weight:400;font-size:11px">${fmtSize(a.size)}</span></div>
+          <div class="art-label">${esc(a.label)}${a.recommended ? '<span class="badge">推荐</span>' : ""} <span style="color:#8c959f;font-weight:400;font-size:11px">${fmtSize(a.size)}</span></div>
           <div class="art-path">${esc(a.path)}</div>
         </div>
         <div class="art-btns">
@@ -358,7 +379,7 @@ document.getElementById("stats").innerHTML =
   (DATA.updated ? ` · 站点数据生成于 ${fmtTime(DATA.updated)}` : "");
 document.getElementById("foot").innerHTML =
   `规则内容取自 <a href="https://magicrule.pages.dev" target="_blank" rel="noopener">magicrule.pages.dev</a>，每日自动同步。<br>` +
-  `点卡片查看全部文件，点标签或「复制」获取链接。`;
+  `点一行查看全部文件，点标签或「复制」获取链接。`;
 
 renderTabs(); render();
 </script>
