@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-30T08:01:52.155844+00:00",
+  "client": "Loon",
+  "rule": "Apple",
+  "rule_updated_at": "2026-12-30T16:01:46+08:00",
+  "source_rule_updated_at": "2026-12-30T08:01:41.421045+00:00",
+  "type_counts": {
+    "IP-CIDR6": 3,
+    "DOMAIN-SUFFIX": 1644,
+    "DOMAIN-KEYWORD": 5,
+    "IP-CIDR": 10,
+    "PROCESS-NAME": 9,
+    "DOMAIN": 282,
+    "USER-AGENT": 5
+  },
+  "total_line_count": 1958,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_50be57f093bd1fff.list",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-30T16:01:46+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "1824f3abe53174b38eb79a50d27e6541c1b321345b16b31a86ca9472510d54a8",
+        "bytes_sha256": "a8ccecbee9b86163696b7eef188d9c9f5fe15db939ce3e3a1870a9a1c7b0bc6e",
+        "semantic_sha256": "8f2c228065c4f6e8c06d551868c11e30ad438c722c5d0510c556c857b6c8585b",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Apple.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Apple.list",
+    "https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Apple.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/apple.txt",
+    "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/apple.txt",
+    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Apple.yaml",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Apple.list",
+    "https://ruleset.skk.moe/List/non_ip/apple_services.conf"
+  ]
+}

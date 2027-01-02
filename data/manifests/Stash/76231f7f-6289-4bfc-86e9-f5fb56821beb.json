@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-12-31T22:49:17.085016+00:00",
+  "client": "Stash",
+  "rule": "Google",
+  "rule_updated_at": "2027-01-01T06:49:16+08:00",
+  "source_rule_updated_at": "2026-12-30T21:56:55.331931+00:00",
+  "type_counts": {
+    "DOMAIN-REGEX": 2,
+    "DOMAIN-SUFFIX": 982,
+    "DOMAIN-KEYWORD": 7,
+    "IP-CIDR": 2,
+    "PROCESS-NAME": 4,
+    "DOMAIN": 257
+  },
+  "total_line_count": 1254,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_classical_929223864b74335e.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:16+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "3c5050de28e6373ed161c00f6842a2f56c1ef33731256200157c04617ad4893f",
+        "bytes_sha256": "4850387a6169249197ac44885afcc844f29037073f7005da8a5aad5c37dbdf27",
+        "semantic_sha256": "54beba0c1d67e1740a08880abcb130a6258ae54b4d50d9f739d6357007d9827f",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_domain_5b7a7b12707cf566.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:14+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "8ea0044656ce4d767138e00fd5fa99dcd5025fb4b4df345a37c24bad1f3e571a",
+        "bytes_sha256": "a9edaeab552eceb2766c7b376eb1cae25c44f84b9802284b15a1ae916ed418c6",
+        "semantic_sha256": "5fc548a87a09f1c38aa28561b1574a8ca7906d65cb3f2da6544c81b48a778a60",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr",
+      "label": "ipcidr",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_ipcidr_12dc86f315b7fb02.yaml",
+      "binary": false,
+      "role": "ipcidr",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:15+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "e0ee098722c6a38730b742cc63d7dba9e285ab2b8f4c5b5abfb569b3d8f77d3d",
+        "bytes_sha256": "b1df868de11eddb67e35daeb178fc16608d322e9799bcf0a76e2e9c69c64284c",
+        "semantic_sha256": "514186eb6f0737bc36c0832d6fcb01ccd0093cd2989d43be3485353eda879ce9",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_classical-rest_1cae79dcb46b07f6.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:16+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "25faaa66a096e0e75e78c689870c74e7a3f3f4b0e61430b238011f7c60f5c7bf",
+        "bytes_sha256": "d3202526242d966f8da5e1559c6c8155eb71c169b081792a52138fa4db9334d3",
+        "semantic_sha256": "c0eec158453b35309cf706a0150d095aa768c00a989f897cf53d015adf5be4f2",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "不含有Youtube分流规则",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Google.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt",
+    "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list"
+  ]
+}

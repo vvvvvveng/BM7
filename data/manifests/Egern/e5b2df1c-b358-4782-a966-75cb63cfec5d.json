@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-16T14:53:38.157752+00:00",
+  "client": "Egern",
+  "rule": "Spotify",
+  "rule_updated_at": "2026-12-16T22:53:38+08:00",
+  "source_rule_updated_at": "2026-10-29T02:37:38.215494+00:00",
+  "type_counts": {
+    "domain_keyword_set": 4,
+    "domain_set": 10,
+    "domain_suffix_set": 23,
+    "ip_cidr_set": 1,
+    "user_agent_set": 1
+  },
+  "total_line_count": 39,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "yaml",
+      "url": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Spotify_rules_9406a00b8d1f743a.yaml",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-12-16T22:53:38+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "fa7943fa4d48c14dc4b4fae2d9b2542804be0dfd3e5215f67d1b5ff65b80b2b7",
+        "bytes_sha256": "8a0057f319b79e14277e40210b7fdc34cf21fcf6e16c2864e7b3388d7049266a",
+        "semantic_sha256": "00d64c8ed82077e6395e4c1e89d3f02da1b3991a313881b06234d9862a28f405",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Spotify.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Spotify.list",
+    "https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/Spotify.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/Spotify.list"
+  ]
+}

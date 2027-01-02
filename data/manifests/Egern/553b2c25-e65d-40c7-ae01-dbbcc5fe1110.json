@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-12-30T17:28:00.866531+00:00",
+  "client": "Egern",
+  "rule": "Twitter",
+  "rule_updated_at": "2026-12-31T01:28:00+08:00",
+  "source_rule_updated_at": "2026-12-30T17:27:42.774033+00:00",
+  "type_counts": {
+    "domain_keyword_set": 1,
+    "domain_set": 2,
+    "domain_suffix_set": 27,
+    "ip_cidr_set": 8
+  },
+  "total_line_count": 38,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "yaml",
+      "url": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Twitter_rules_af56f7bb58355c80.yaml",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-12-31T01:28:00+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "8cad5b2b43b549b2759b7e169918074969a948a68325bee04510f614a60af2ed",
+        "bytes_sha256": "35559684c0b413e88d06869e679e30e609790164210fe19bd30439aac22ef5d3",
+        "semantic_sha256": "255ffb993334d172d064e2f166ecbbd250798c4719a56a0e5129674dbf6ce6a6",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Twitter.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Twitter.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Twitter.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Twitter.list"
+  ]
+}

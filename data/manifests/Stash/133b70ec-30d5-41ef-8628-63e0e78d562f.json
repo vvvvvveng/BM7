@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-16T04:54:07.834896+00:00",
+  "client": "Stash",
+  "rule": "Cloudflare",
+  "rule_updated_at": "2026-12-16T12:54:06+08:00",
+  "source_rule_updated_at": "2026-08-07T02:23:04.777182+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 77,
+    "IP-CIDR": 15,
+    "IP-CIDR6": 7
+  },
+  "total_line_count": 99,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Cloudflare_classical_896dbe0a45adbef2.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-16T12:54:05+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "50dfbaba3cc98b3cdee2241c37c3142420d9cd4910001f0b3ff7bf32cc404eb9",
+        "bytes_sha256": "83903094a6c9b8b4420e706e16de1cee41224a9bc34d9063f839887616489d34",
+        "semantic_sha256": "a1af62e88a16b6b2114e269c1cb4ffe3d03cf258fb8f185002868cf0705640d8",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Cloudflare_domain_88c43b32775bea8b.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-16T12:54:05+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "e3db6ad1b3b39c10986e7690c9ae8ac2d67aa46cbd4d8f4b3acac32006239385",
+        "bytes_sha256": "dc59360372b5a962e78f46454fdde2566b6fc5f831ab883d4c72ad2b643897cc",
+        "semantic_sha256": "3e9ba068415df09842b48ae73af329327cd22800b17eff875d167878324c0ea6",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr",
+      "label": "ipcidr",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Cloudflare_ipcidr_c16651be0e3325b8.yaml",
+      "binary": false,
+      "role": "ipcidr",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-16T12:54:06+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "e788990290468dc20af525cc9a7a06a12b6408ce0cbb72a0f7ed42ebaf549204",
+        "bytes_sha256": "eac1d4bc70a2b468ae87547ccc5da87198e75f45efac31d4b452d4501cae743a",
+        "semantic_sha256": "6b49a490cbd5ba200ea12e38207828d623713dac883195e395f5da1f61bd2c4c",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Cloudflare.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Cloudflare.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Cloudflare.list"
+  ]
+}

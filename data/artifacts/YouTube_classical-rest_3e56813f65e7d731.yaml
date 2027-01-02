@@ -1,0 +1,16 @@
+# NAME: YouTube
+# AUTHOR: MagicRule
+# REPO: https://magicrule.pages.dev
+# UPDATED: 2026-11-28 18:17:58
+# BEHAVIOR: classical
+# DOMAIN-KEYWORD: 1
+# DOMAIN-WILDCARD: 3
+# USER-AGENT: 2
+
+payload:
+- 'DOMAIN-KEYWORD,youtube'
+- 'DOMAIN-WILDCARD,youtube.*'
+- 'DOMAIN-WILDCARD,youtube.*.*'
+- 'DOMAIN-WILDCARD,youtube.com.*'
+- 'USER-AGENT,*youtube*'
+- 'USER-AGENT,YouTube*'

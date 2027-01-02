@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-18T19:52:57.072189+00:00",
+  "client": "QuantumultX",
+  "rule": "MeiTuan",
+  "rule_updated_at": "2026-12-19T03:52:53+08:00",
+  "source_rule_updated_at": "2026-07-26T06:26:57.951348+00:00",
+  "type_counts": {
+    "HOST-SUFFIX": 19
+  },
+  "total_line_count": 19,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/MeiTuan_rules_9bab0ba131b6016b.list",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-12-19T03:52:53+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "0943c00eb2bc500b45dfb15ca3ea6218400014b97dee5c4d0f75fb5b6424e549",
+        "bytes_sha256": "7ab6e9ae8be5af1175d63cdbd449ca2d0a4d7d994d467b2d2d0acce7c9fdba6e",
+        "semantic_sha256": "8aa018b10478c48a5476272065aceeb9ee3348fdd0e9f2284e5235dc15a20c6a",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/MeiTuan.list"
+  ]
+}

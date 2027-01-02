@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-29T08:16:24.080373+00:00",
+  "client": "QuantumultX",
+  "rule": "GitHub",
+  "rule_updated_at": "2026-12-29T16:16:21+08:00",
+  "source_rule_updated_at": "2026-11-12T02:17:16.083390+00:00",
+  "type_counts": {
+    "HOST": 33,
+    "HOST-KEYWORD": 1,
+    "HOST-SUFFIX": 40
+  },
+  "total_line_count": 74,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/GitHub_rules_8ae314ae6a73a225.list",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-12-29T16:16:21+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "5ceda5d7c68ea777e7424b65f28fea28037fec05c2f1cbebfdb2e62cd0221d60",
+        "bytes_sha256": "c07e78fcc7ea51e5744b13b01863906c711e77f7d62fe22f3c1d1713af279985",
+        "semantic_sha256": "3d21ce76e25d3fcdf958ac11435c23d3ce8b41b516ce75dc362172f3ae3b9da7",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Github.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Github.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Github.list"
+  ]
+}

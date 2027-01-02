@@ -1,0 +1,45 @@
+{
+  "generated_at": "2027-01-01T11:21:26.294280+00:00",
+  "client": "Loon",
+  "rule": "Microsoft",
+  "rule_updated_at": "2027-01-01T19:21:21+08:00",
+  "source_rule_updated_at": "2027-01-01T11:21:18.808528+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 786,
+    "DOMAIN-KEYWORD": 4,
+    "PROCESS-NAME": 2,
+    "DOMAIN": 103,
+    "USER-AGENT": 3
+  },
+  "total_line_count": 898,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_7fd3d40967dabeef.list",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T19:21:21+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "94707413eb315a54df8f716c04c8445c54a648ae555d8f5abd01d1e3561507e2",
+        "bytes_sha256": "1363eeb645acbb1bd79f278c1401c8e4c21ba519c527a96e9fe2479450b66ee8",
+        "semantic_sha256": "fb25fd59b9f3101a6e279e0613a110f11113113fec047dd5b038be7a9195ebb8",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Microsoft.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Microsoft.list",
+    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Microsoft.yaml",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Microsoft.list"
+  ]
+}

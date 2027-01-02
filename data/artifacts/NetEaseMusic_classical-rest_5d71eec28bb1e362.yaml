@@ -1,0 +1,11 @@
+# NAME: NetEaseMusic
+# AUTHOR: MagicRule
+# REPO: https://magicrule.pages.dev
+# UPDATED: 2026-11-28 18:19:08
+# BEHAVIOR: classical
+# USER-AGENT: 3
+
+payload:
+- 'USER-AGENT,%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90'
+- 'USER-AGENT,%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90*'
+- 'USER-AGENT,NeteaseMusic*'

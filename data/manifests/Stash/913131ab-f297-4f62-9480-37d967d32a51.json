@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-11-28T10:23:49.939910+00:00",
+  "client": "Stash",
+  "rule": "PayPal",
+  "rule_updated_at": "2026-11-28T18:23:49+08:00",
+  "source_rule_updated_at": "2026-07-26T06:36:59.785382+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 245,
+    "DOMAIN-KEYWORD": 1,
+    "DOMAIN": 1,
+    "USER-AGENT": 1
+  },
+  "total_line_count": 248,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/PayPal_classical_b0a21d3d4aef0906.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-11-28T18:23:49+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "964ac8be024245231873249756ecb3d3ac7b0c09f829751664b2bdc14dba7d5a",
+        "bytes_sha256": "83d81a14e89a0c453be8a66a8e6ae75e6283037bf52e1ab3cbfc4e3ae52fc295",
+        "semantic_sha256": "da28bb597025c1464bbd3e6c46c017fc3f8adab3c57d7f8be4f544248647f960",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/PayPal_domain_9d660e3edc22fa68.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-11-28T18:23:49+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "f761c1455132ed76fc53c00f2b666e2f489ecc7720ebf269d6d749cbe0d9be66",
+        "bytes_sha256": "31583c7c428d0d558467de4a2339c1b5e6c3694d1d9542e4e488259fd1c0eacc",
+        "semantic_sha256": "b945d68b458c535959019637beaefb0225eab4059a6325b64894c63f4c0d14c3",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/PayPal_classical-rest_d25333040e28f69d.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-11-28T18:23:49+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "34aa5ba33889949b4f163c862078738da3e95cace0f02e2773db147b85cda2e2",
+        "bytes_sha256": "7082b2bd780e7692ccdce9d8f9ac2172ede7cab634966d92acf94cb7967d0df3",
+        "semantic_sha256": "b7bfaea3293aeb3d9b341d9332a0726ea5f84b056c32bf38447b99a04216f9cb",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/PayPal.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/PayPal.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/PayPal.list",
+    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/PayPal.yaml",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Paypal.list"
+  ]
+}

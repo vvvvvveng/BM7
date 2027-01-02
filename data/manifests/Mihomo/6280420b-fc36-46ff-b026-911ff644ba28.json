@@ -1,0 +1,150 @@
+{
+  "generated_at": "2026-12-30T03:08:17.675517+00:00",
+  "client": "Mihomo",
+  "rule": "Telegram",
+  "rule_updated_at": "2026-12-30T11:08:17+08:00",
+  "source_rule_updated_at": "2026-12-23T14:46:07.211540+00:00",
+  "type_counts": {
+    "IP-CIDR6": 7,
+    "DOMAIN-SUFFIX": 26,
+    "DOMAIN-KEYWORD": 1,
+    "IP-CIDR": 25,
+    "PROCESS-NAME": 6,
+    "IP-ASN": 5
+  },
+  "total_line_count": 70,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Telegram_classical_ec67e1f0a43104a8.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-30T11:08:16+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "f22802249bbb5378db04f56f8efa4cc1b0ada3e5b565276428a8ce79da99c447",
+        "bytes_sha256": "996c2d64dee0f856cfcd924385edcdd77a3244265b71dbfc8433cbd359302997",
+        "semantic_sha256": "811a293c87f797b39792fbea840586876c8bace9561e199afa8efbecb343df0f",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Telegram_domain_264a9fa2c66e2e5d.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-30T11:08:16+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "0a671e7cedb05ac53d7450bda6c474678b8177745048b73cd1301df3afeea553",
+        "bytes_sha256": "8faf92138797ed4893532f075a512cec7c31d3f4665961bb870de092cdd882dc",
+        "semantic_sha256": "7539b86b251fce472232d944965e0d401379987d710b1e9ce91c9991735aea6b",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-mrs",
+      "label": "domain(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Telegram_domain-mrs_da57f262d121afe2.mrs",
+      "binary": true,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "956c720af3ee327defdc151c1ed97299fd43dc93588327e85be6084dc6130acd",
+        "bytes_sha256": "b2ba6bf069ec6dea99df154d84e81153ebabd9f174fa167a499fde6d84c048ff",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr",
+      "label": "ipcidr",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Telegram_ipcidr_42510262d39e532e.yaml",
+      "binary": false,
+      "role": "ipcidr",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-30T11:08:16+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "95a298178d908da5b6319a6d0297d56fccfda684efc1ba9d980a6cfbba99ebde",
+        "bytes_sha256": "739d6aa0f4da0e5fdcb0d1e087b960c99954db38a3cbbc819ce982361a514456",
+        "semantic_sha256": "fe5d457dc4777f26f677581d72127918727df12ed9876216051cbea98e44d8f5",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr-mrs",
+      "label": "ipcidr(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Telegram_ipcidr-mrs_9f9c7386571fe662.mrs",
+      "binary": true,
+      "role": "ipcidr",
+      "recommended": false,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "3e3088057c0e9c759333555d127e46a6d38fff02951636c99e39e818bbf5baad",
+        "bytes_sha256": "96fbc34eaea8d1c8b1595b763372b6fc86ac5bd8946c455c8259a0b7b1bb17f4",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Telegram_classical-rest_a10ac54bdba75cfe.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-30T11:08:17+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "3c097937d32581db0e076a01a9d73a07dc5301d82958151bab4848245f30105c",
+        "bytes_sha256": "fcb6cff8c91a26f2468897bbff07e72a950dcbd1d9aa4a90544f890ed4948715",
+        "semantic_sha256": "6970c83e9d105a59da7453873d4cb1169ccfd73f7363dc8917674a50e0bc8566",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://core.telegram.org/resources/cidr.txt",
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Telegram.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Telegram.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Telegram.list",
+    "https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/Telegram.list",
+    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/App/social/Telegram.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Telegram.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Telegram.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/telegramcidr.txt",
+    "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/telegramcidr.txt",
+    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Telegram.yaml",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Telegram.list",
+    "https://ruleset.skk.moe/List/ip/telegram.conf",
+    "https://ruleset.skk.moe/List/non_ip/telegram.conf"
+  ]
+}

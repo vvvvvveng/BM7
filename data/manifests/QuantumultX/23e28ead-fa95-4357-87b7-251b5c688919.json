@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-11-28T10:19:08.607266+00:00",
+  "client": "QuantumultX",
+  "rule": "NetEaseMusic",
+  "rule_updated_at": "2026-11-28T18:19:08+08:00",
+  "source_rule_updated_at": "2026-07-26T07:37:04.642685+00:00",
+  "type_counts": {
+    "IP-CIDR": 35,
+    "HOST-SUFFIX": 13,
+    "HOST": 1,
+    "USER-AGENT": 3
+  },
+  "total_line_count": 52,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/NetEaseMusic_rules_7edfe7dcab10f3be.list",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-11-28T18:19:08+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "32a5a54ff3a2b14fcdbda458a05a71cf082a81335ed503eacc312f8b7e8543b1",
+        "bytes_sha256": "cb6c0e4ad0979985324ac8a8d649d5c4fe0f69afcb5916f01ab2120cc8f2d9b5",
+        "semantic_sha256": "bc51a58d88a7f57fb5b94cdfe1f859f5fb10ddc36d1fb20b0f021e52fa685373",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/NetEaseMusic.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEaseMusic.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/NeteaseMusic.list",
+    "https://raw.githubusercontent.com/Mazetsz/ACL4SSR/master/Clash/NetEaseCloudMusic.list",
+    "https://ruleset.skk.moe/List/non_ip/neteasemusic.conf"
+  ]
+}

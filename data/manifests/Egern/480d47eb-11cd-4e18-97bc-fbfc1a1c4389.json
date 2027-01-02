@@ -1,0 +1,46 @@
+{
+  "generated_at": "2027-01-01T11:21:36.853718+00:00",
+  "client": "Egern",
+  "rule": "Microsoft",
+  "rule_updated_at": "2027-01-01T19:21:36+08:00",
+  "source_rule_updated_at": "2027-01-01T11:21:19.094573+00:00",
+  "type_counts": {
+    "domain_wildcard_set": 1,
+    "domain_set": 103,
+    "domain_suffix_set": 786,
+    "domain_regex_set": 1,
+    "user_agent_set": 3,
+    "domain_keyword_set": 4
+  },
+  "total_line_count": 898,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "yaml",
+      "url": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Microsoft_rules_252485ca6831eaee.yaml",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2027-01-01T19:21:36+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "4db7b501c5dfae4f767da5cc9d294f99ba342bd936e2f3890ce61a3b5026e0d5",
+        "bytes_sha256": "50bb8201e3da1d15b0086a7e900fa54696be7c98532c5a0ea8a53e24c459199e",
+        "semantic_sha256": "ee2675f7a10f1edbe6b3b5c2808709fcd15717cc64f9b13c71d0485307add670",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Microsoft.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Microsoft.list",
+    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Microsoft.yaml",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Microsoft.list"
+  ]
+}

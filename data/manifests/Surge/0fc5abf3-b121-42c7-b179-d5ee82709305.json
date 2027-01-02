@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-12-28T11:05:37.283333+00:00",
+  "client": "Surge",
+  "rule": "YouTube",
+  "rule_updated_at": "2026-12-28T19:05:34+08:00",
+  "source_rule_updated_at": "2026-12-28T11:05:20.366988+00:00",
+  "type_counts": {
+    "DOMAIN": 8,
+    "DOMAIN-KEYWORD": 1,
+    "DOMAIN-SUFFIX": 194,
+    "IP-CIDR": 2,
+    "IP-CIDR6": 1,
+    "USER-AGENT": 2
+  },
+  "total_line_count": 208,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rules_329ca26de78c21fe.list",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-28T19:05:33+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "dce1ba22c0650140961a5a862d9c66ad2e0ec5b0f7c99a2d575cc2869a34b391",
+        "bytes_sha256": "f8df19b84d2f9615e553413993344123febca33e789e88cb195c63d503a85809",
+        "semantic_sha256": "649b45ad86a00ae2ae3729f1c1ae1d0a46c5b46d2fe204ab063b8a674ba032de",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-set",
+      "label": "DOMAIN-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_domain-set_f04f1fcde3be20f2.list",
+      "binary": false,
+      "role": "domain-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-28T19:05:34+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "e1655c4d1bcffae48c9ed5e3f27b87c68d30af79f87595b623235d97c0abef3a",
+        "bytes_sha256": "1634b1553f32b65e91bb1c329bd96ca76683e76c64054342530e5ef103fb04a3",
+        "semantic_sha256": "7999d559b885114596238b3f25e9fe1b43c9df673930e3b6e3479d90cb0bdd62",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "rule-set",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rule-set_c91917733d3323ab.list",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-28T19:05:34+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "93ba74833532fcfacc73be3c7826a9dfca125f5e75dd95d0ccac6a771555f0f8",
+        "bytes_sha256": "6360005477237dc523d9ff207ab8ffa69aa365282556159831486b2e82f778d6",
+        "semantic_sha256": "587b763d4750b3dc8cc45b93e0567bd5dc1dffa4863b2771c3279f3ceaf15c6f",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/YouTube.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list",
+    "https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/YouTube.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/YouTube.list"
+  ]
+}

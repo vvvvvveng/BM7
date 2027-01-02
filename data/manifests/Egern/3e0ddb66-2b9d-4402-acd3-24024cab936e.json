@@ -1,0 +1,47 @@
+{
+  "generated_at": "2027-01-01T22:37:42.048797+00:00",
+  "client": "Egern",
+  "rule": "Global",
+  "rule_updated_at": "2027-01-02T06:37:41+08:00",
+  "source_rule_updated_at": "2026-12-31T03:34:26.051125+00:00",
+  "type_counts": {
+    "domain_wildcard_set": 61,
+    "domain_set": 1863,
+    "domain_suffix_set": 20339,
+    "user_agent_set": 2,
+    "domain_keyword_set": 41
+  },
+  "total_line_count": 22306,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "yaml",
+      "url": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Global_rules_8536df1d600294d1.yaml",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2027-01-02T06:37:41+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "a27a43cd9aee1354c0993625d7ebacfdb0c71ad9c5330bb8b881e30851b30fa0",
+        "bytes_sha256": "0da4b044ab8e988579bc3f2a64663e37d6511d42647f392feb983d056e2dcd8e",
+        "semantic_sha256": "86ca994f28b033fed09e36b5158b14458cad5387dfae9d990a6f95ec40950a77",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list",
+    "https://ruleset.skk.moe/List/domainset/cdn.conf",
+    "https://ruleset.skk.moe/List/non_ip/apple_services.conf",
+    "https://ruleset.skk.moe/List/non_ip/cdn.conf",
+    "https://ruleset.skk.moe/List/non_ip/global.conf",
+    "https://ruleset.skk.moe/List/non_ip/microsoft.conf"
+  ]
+}

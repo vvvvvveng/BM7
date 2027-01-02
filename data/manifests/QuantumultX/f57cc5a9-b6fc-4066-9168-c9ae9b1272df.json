@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-11-28T10:28:41.861538+00:00",
+  "client": "QuantumultX",
+  "rule": "Notion",
+  "rule_updated_at": "2026-11-28T18:28:41+08:00",
+  "source_rule_updated_at": "2026-07-26T06:52:38.764810+00:00",
+  "type_counts": {
+    "HOST-SUFFIX": 7
+  },
+  "total_line_count": 7,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Notion_rules_ca839208a396a5a9.list",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-11-28T18:28:41+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "eddd57dea971e8b0f4998c8828187284588c962f70a9a961a898a4fc76d84ddc",
+        "bytes_sha256": "6242360e5c7c597a94f38cc5ee310b32843542e12bec8f5d0ff0433e39afd839",
+        "semantic_sha256": "60b20de14870ae28601f1503e34e4d524bc9299fffe6bdf53c1b5eb3a85bf5da",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Notion.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Notion.list"
+  ]
+}

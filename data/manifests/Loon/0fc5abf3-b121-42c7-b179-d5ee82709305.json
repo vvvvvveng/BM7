@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-28T11:05:37.275483+00:00",
+  "client": "Loon",
+  "rule": "YouTube",
+  "rule_updated_at": "2026-12-28T19:05:33+08:00",
+  "source_rule_updated_at": "2026-12-28T11:05:18.346409+00:00",
+  "type_counts": {
+    "DOMAIN": 8,
+    "DOMAIN-KEYWORD": 1,
+    "DOMAIN-SUFFIX": 194,
+    "IP-CIDR": 2,
+    "IP-CIDR6": 1,
+    "USER-AGENT": 2
+  },
+  "total_line_count": 208,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rules_329ca26de78c21fe.list",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-28T19:05:33+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "dce1ba22c0650140961a5a862d9c66ad2e0ec5b0f7c99a2d575cc2869a34b391",
+        "bytes_sha256": "8a33caefc402fb971a6680672308bec3fb2032203a9badfef49ae2a2970a0d68",
+        "semantic_sha256": "649b45ad86a00ae2ae3729f1c1ae1d0a46c5b46d2fe204ab063b8a674ba032de",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/YouTube.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list",
+    "https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/YouTube.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/YouTube.list"
+  ]
+}

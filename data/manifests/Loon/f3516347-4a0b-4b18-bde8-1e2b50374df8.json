@@ -1,0 +1,78 @@
+{
+  "generated_at": "2027-01-01T20:31:20.615423+00:00",
+  "client": "Loon",
+  "rule": "Advertising",
+  "rule_updated_at": "2027-01-02T04:28:59+08:00",
+  "source_rule_updated_at": "2027-01-01T20:19:46.668490+00:00",
+  "type_counts": {
+    "DOMAIN": 17757,
+    "DOMAIN-KEYWORD": 215,
+    "DOMAIN-SUFFIX": 244347,
+    "IP-ASN": 15,
+    "IP-CIDR": 1021,
+    "IP-CIDR6": 5,
+    "URL-REGEX": 11,
+    "USER-AGENT": 1
+  },
+  "total_line_count": 263372,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_rules_92f7f17d8451b74a.list",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-02T04:28:59+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "11f3d21fcf3717b00b5fd88feb03b83728125491d0199d3313625270c422edd8",
+        "bytes_sha256": "b7d63e7fea32af1147b2ef9405065847b7b30c26843906a39a1e0dec73c3b62f",
+        "semantic_sha256": "e294bcd6c30d00f7d0e3990febab07e94fd9a1d5a1738a0c4a7a6b6ad443834c",
+        "normalized_header_lines": 5,
+        "shared": true
+      }
+    },
+    {
+      "key": "mitm",
+      "label": "MITM",
+      "ext": "plugin",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_mitm_c14dc5f46b172968.plugin",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "cfc7234dc620466258b567c42daf71ff42468aadc0be101c37dff840d81b6a97",
+        "bytes_sha256": "4492c26161a30a8eeeffc1620cbf5220298874d7e060a39a7f84ffd4acd16628",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    }
+  ],
+  "description": "可能存在部分误拦截，建议搭配放行规则进行修正。",
+  "providers": [
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyList.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyListChina.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list",
+    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/ad-domains.list",
+    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/video-ad.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt",
+    "https://raw.githubusercontent.com/an0na/R/master/Filter/AdBlock.list",
+    "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.list",
+    "https://raw.githubusercontent.com/scomper/surge-list/master/adblock.list",
+    "https://raw.githubusercontent.com/scomper/surge-list/master/reject.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/AdReject.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/Hijacking.list",
+    "https://ruleset.skk.moe/List/domainset/reject.conf",
+    "https://ruleset.skk.moe/List/ip/reject.conf",
+    "https://ruleset.skk.moe/List/non_ip/reject-drop.conf",
+    "https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf",
+    "https://ruleset.skk.moe/List/non_ip/reject.conf"
+  ]
+}

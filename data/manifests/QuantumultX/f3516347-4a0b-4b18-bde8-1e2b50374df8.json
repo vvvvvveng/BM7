@@ -1,0 +1,79 @@
+{
+  "generated_at": "2027-01-01T20:31:20.611465+00:00",
+  "client": "QuantumultX",
+  "rule": "Advertising",
+  "rule_updated_at": "2027-01-02T04:28:44+08:00",
+  "source_rule_updated_at": "2027-01-01T20:19:42.928904+00:00",
+  "type_counts": {
+    "HOST": 17757,
+    "HOST-KEYWORD": 215,
+    "HOST-SUFFIX": 244347,
+    "HOST-WILDCARD": 22,
+    "IP6-CIDR": 5,
+    "IP-ASN": 15,
+    "IP-CIDR": 1021,
+    "URL-REGEX": 11,
+    "USER-AGENT": 1
+  },
+  "total_line_count": 263394,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_rules_1cf7e3cc4c64d6c0.list",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2027-01-02T04:28:44+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "6eb436402a93c0c4ba87b191d90e13f1efb4c7b96a77176f8f737d0e7c220827",
+        "bytes_sha256": "a891a086fc80412977da4c87c733e47613ec4577eac3718792b7429264300b3a",
+        "semantic_sha256": "073f0ee14eaf0d2f3e4bede8889c3854974e602039f6200aaa97ad03fb2aecac",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "mitm",
+      "label": "MITM",
+      "ext": "snippet",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_mitm_d2f83f4342958d8f.snippet",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2027-01-02T04:28:44+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "47bb40b156f5ccd6733d2283da86f5460716e5d2f2b8839f11d1fa01537551e8",
+        "bytes_sha256": "b1e5a33ff728e0d5b93b9d698156281a40f8b4ede364b199548546c0872c5d6b",
+        "semantic_sha256": "4a9c2450c0c33fffd9b424664544d50686ad91b537087160c1297f111d96d150",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "可能存在部分误拦截，建议搭配放行规则进行修正。",
+  "providers": [
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyList.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyListChina.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list",
+    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/ad-domains.list",
+    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/video-ad.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt",
+    "https://raw.githubusercontent.com/an0na/R/master/Filter/AdBlock.list",
+    "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.list",
+    "https://raw.githubusercontent.com/scomper/surge-list/master/adblock.list",
+    "https://raw.githubusercontent.com/scomper/surge-list/master/reject.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/AdReject.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/Hijacking.list",
+    "https://ruleset.skk.moe/List/domainset/reject.conf",
+    "https://ruleset.skk.moe/List/ip/reject.conf",
+    "https://ruleset.skk.moe/List/non_ip/reject-drop.conf",
+    "https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf",
+    "https://ruleset.skk.moe/List/non_ip/reject.conf"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "generated_at": "2026-12-31T22:49:17.081208+00:00",
+  "client": "Mihomo",
+  "rule": "Google",
+  "rule_updated_at": "2027-01-01T06:49:15+08:00",
+  "source_rule_updated_at": "2026-12-30T21:56:49.000751+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 982,
+    "DOMAIN-KEYWORD": 7,
+    "IP-CIDR": 2,
+    "PROCESS-NAME": 5,
+    "DOMAIN": 257
+  },
+  "total_line_count": 1253,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_classical_fe2edb12daf1b32f.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:14+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "9934b0bcabc5099f0fcf9b83f320853b211696ec8729534febe8c6d4387d84f0",
+        "bytes_sha256": "781990f32fc3907a3bea16b5ea79636771b322808e000e26635e7ee1a0b10448",
+        "semantic_sha256": "cefde124bf445ae759bc3a4eb1e30a9fcb8c6047ea60d96a69fb7b98a3a86316",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_domain_5b7a7b12707cf566.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:14+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "8ea0044656ce4d767138e00fd5fa99dcd5025fb4b4df345a37c24bad1f3e571a",
+        "bytes_sha256": "83a5a3a3e1139ee059b290a39b6f1ec8d598d056d5643eb33df7b868fb3c529b",
+        "semantic_sha256": "5fc548a87a09f1c38aa28561b1574a8ca7906d65cb3f2da6544c81b48a778a60",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-mrs",
+      "label": "domain(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_domain-mrs_bf3ab049cabc9d56.mrs",
+      "binary": true,
+      "role": "domain",
+      "recommended": true,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "4bc959595cd3322cb6a3eb9cad890ec20869045a5a0ddfd7006255d1faf2d142",
+        "bytes_sha256": "8768e8841a7d08c736bed0fe17b0f0f71b0843ddd10c23ce2c223acc63880e47",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr",
+      "label": "ipcidr",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_ipcidr_12dc86f315b7fb02.yaml",
+      "binary": false,
+      "role": "ipcidr",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:15+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "e0ee098722c6a38730b742cc63d7dba9e285ab2b8f4c5b5abfb569b3d8f77d3d",
+        "bytes_sha256": "252d69147d11515e6d560a6b3d07b902053cc4e12d7dc3f0af0bcd912a84938a",
+        "semantic_sha256": "514186eb6f0737bc36c0832d6fcb01ccd0093cd2989d43be3485353eda879ce9",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr-mrs",
+      "label": "ipcidr(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_ipcidr-mrs_b5c7b9b406d1cd71.mrs",
+      "binary": true,
+      "role": "ipcidr",
+      "recommended": true,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "f340c11d9aa9f17aaa1c11d49dbd168c78acb3eab82cbe99226148d11da31eae",
+        "bytes_sha256": "84c06aa57a3b55f10f7aec81083f756ca364541c37131db6a281c1fb049e21d6",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_classical-rest_bac5fc473d665b26.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:15+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "48bcf8e3525f958ec45d61cc0bc6e202e2933386eea8160fdca92600288372c5",
+        "bytes_sha256": "ce35db46f1a5524b26d6a04ff006d3517efd4fb9b7e4bca8290c5ef98414396a",
+        "semantic_sha256": "ba1bd141e1f9da697f6844df90b9fdc041abd2ea66d28470ec60c6f1ab8f95c2",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "不含有Youtube分流规则",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Google.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt",
+    "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list"
+  ]
+}

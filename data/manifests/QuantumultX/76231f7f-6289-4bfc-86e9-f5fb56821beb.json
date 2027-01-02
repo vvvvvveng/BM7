@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-12-31T22:49:17.059923+00:00",
+  "client": "QuantumultX",
+  "rule": "Google",
+  "rule_updated_at": "2027-01-01T06:49:11+08:00",
+  "source_rule_updated_at": "2026-12-30T21:55:25.163649+00:00",
+  "type_counts": {
+    "IP-CIDR": 2,
+    "HOST-SUFFIX": 982,
+    "HOST-KEYWORD": 7,
+    "HOST": 257
+  },
+  "total_line_count": 1248,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_d1123fc9c30418d4.list",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:11+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "c7c0a4ff62990ad245f1602270a667f64524ed842ba4d9b03fc2e6451cd37056",
+        "bytes_sha256": "e4374f84193a06cc4e019127fd7c90734ef9ddbb9938a0d7649d4329e85912eb",
+        "semantic_sha256": "e04821f1b4965ab175b4815c09d5ff8869b49d8aa90e8acd561430b653656f91",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "不含有Youtube分流规则",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Google.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt",
+    "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list"
+  ]
+}

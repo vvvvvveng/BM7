@@ -1,0 +1,45 @@
+{
+  "generated_at": "2027-01-01T11:21:26.288859+00:00",
+  "client": "QuantumultX",
+  "rule": "Microsoft",
+  "rule_updated_at": "2027-01-01T19:21:21+08:00",
+  "source_rule_updated_at": "2027-01-01T11:21:18.720249+00:00",
+  "type_counts": {
+    "HOST-WILDCARD": 1,
+    "HOST-SUFFIX": 786,
+    "HOST-KEYWORD": 4,
+    "HOST": 103,
+    "USER-AGENT": 3
+  },
+  "total_line_count": 897,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_de644bdb97d4d9ff.list",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2027-01-01T19:21:21+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "18aed25b5b5e5e9d76cd3d4b3a0e6962d3fb59a2607f60852bdd77081e279f78",
+        "bytes_sha256": "55692ef4cc9f72895a6a321383082f9dc3f36e65254263bad8eab4e63c77c983",
+        "semantic_sha256": "3edb239dddcbfefcb514fb7e2ee598122048ec344bbb3541a6b0eeff03158262",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Microsoft.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Microsoft.list",
+    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Microsoft.yaml",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Microsoft.list"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "generated_at": "2026-12-18T19:52:57.097704+00:00",
+  "client": "Stash",
+  "rule": "MeiTuan",
+  "rule_updated_at": "2026-12-19T03:52:55+08:00",
+  "source_rule_updated_at": "2026-07-26T06:27:05.468817+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 19
+  },
+  "total_line_count": 19,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/MeiTuan_classical_a71b04b32af70b7b.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-19T03:52:55+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "482efd6b6e54fc6590ca681ce9a93e60db54edf9cba4c57fc209b7bc54118c3a",
+        "bytes_sha256": "bd1f5b2c3963fa1542ca8f619d1e1d3cc1e020465b254923ec5e603707ac5d56",
+        "semantic_sha256": "ddba941234f025b58ea99bb781e0b12654d2b92490028f52373b0b626c5bd9d8",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/MeiTuan_domain_d4be564cf5c6212b.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-19T03:52:55+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "19cc8ad985a388d1bf44096d61edc52dfbfdcc8ec0ff2aaa8cf844b888b7e7af",
+        "bytes_sha256": "907eaec1148d12056a31d28665182ee1bc662c29eae6f809cd1d92ce61630849",
+        "semantic_sha256": "cd28a26475734d0b73848d978b91db7a7b21004bf3ea4f83eda0a1635169b8a5",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/MeiTuan.list"
+  ]
+}

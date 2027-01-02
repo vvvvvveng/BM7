@@ -1,0 +1,139 @@
+{
+  "generated_at": "2026-12-28T03:54:51.405131+00:00",
+  "client": "Mihomo",
+  "rule": "OpenAI",
+  "rule_updated_at": "2026-12-28T11:54:49+08:00",
+  "source_rule_updated_at": "2026-12-23T13:58:36.989357+00:00",
+  "type_counts": {
+    "DOMAIN": 24,
+    "DOMAIN-KEYWORD": 4,
+    "DOMAIN-SUFFIX": 23,
+    "IP-ASN": 1,
+    "IP-CIDR": 3,
+    "IP-CIDR6": 1,
+    "PROCESS-NAME": 7
+  },
+  "total_line_count": 63,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_classical_cda01886e7b2ee62.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-28T11:54:47+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "662a091a583af9d473d136def1b23ca56d23c5a65b89dc147af04c5984185a1e",
+        "bytes_sha256": "2550bd43b441a922c8f33a26a2b071f5e247a451df3ff095bd217ca870f35932",
+        "semantic_sha256": "a4dbcd85c4a383b4b40a3f717aa1f04da97859ac4a3adf0f76e001943a2f7352",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_domain_debf20366ce1407d.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-28T11:54:47+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "debfcd5aa464396a31a5e709a5cdf95f9dc6585aff2a5f9c0520b3500aa075b4",
+        "bytes_sha256": "b6b84760c0f3c143d9404cd491f45e4e1f91655f06e3d0eba5b65996b7ede986",
+        "semantic_sha256": "b3db9702046f8cc5e10063b0d3ec39b163185b1975a500c7b1e5ea61de170942",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-mrs",
+      "label": "domain(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_domain-mrs_fadf486f6b825017.mrs",
+      "binary": true,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "1c5a70e9be84a44aae0c1ca455e1b1c7f35b76c4f531357ea6e5b2d09d14d498",
+        "bytes_sha256": "cfad24bf54fb8d75374256b33571d8ef73695023729f6bef8e7d6ba43871eb75",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr",
+      "label": "ipcidr",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_ipcidr_29f361d788d370be.yaml",
+      "binary": false,
+      "role": "ipcidr",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-28T11:54:49+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "32c32c78a40acdd1a8d96ffa0e021a13674e6f9cbf0e24ec82c6a8d488ecb5f0",
+        "bytes_sha256": "4a9e46ea282a937da59f36f1f33facb6b912e135a4e89718e49ade7f225f3f9b",
+        "semantic_sha256": "63babfc0e952480e196ca79a773645a0b6dedc0fad5ca9bf762ceb3939ab8d65",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr-mrs",
+      "label": "ipcidr(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_ipcidr-mrs_3d1dfb54fd27623f.mrs",
+      "binary": true,
+      "role": "ipcidr",
+      "recommended": false,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "a6fb0a8d05eb5f05e0101492d5a2e4c435cb5dd8c45805a2c74b78913f981811",
+        "bytes_sha256": "756ca606eaac8420e1e66def2f7a0380f986578d28b3a6b1d3e13b4fdd297f37",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_classical-rest_14d129e87baba6cf.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-28T11:54:49+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "2249ec7ebb17357ebd83aee77c77750d4c8fab5c01e654c19f96b3591bfcb9b6",
+        "bytes_sha256": "07cf4be37fabd872238a6765f83bb5575239d2130bf03161023528cb63d51842",
+        "semantic_sha256": "79a8d30162ccab3d33cf4909eecd0a1288e0763bbcdfa2f5a70a025cc2400e01",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/openai.list",
+    "https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/refs/heads/master/OpenAI.yaml"
+  ]
+}

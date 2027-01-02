@@ -1,0 +1,135 @@
+{
+  "generated_at": "2026-12-31T22:33:11.204345+00:00",
+  "client": "Mihomo",
+  "rule": "XiaoMi",
+  "rule_updated_at": "2027-01-01T06:33:09+08:00",
+  "source_rule_updated_at": "2026-12-31T22:33:02.817315+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 184,
+    "IP-CIDR": 15,
+    "PROCESS-NAME": 2
+  },
+  "total_line_count": 201,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/XiaoMi_classical_b52a4f21f89b5ef5.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T06:33:09+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "b242e992c703b1fbc2d4f18652f048dd35bac201eeadad76891488819a9be318",
+        "bytes_sha256": "9a405d0ecfab1d1363811cc17422055373b40fea69b9b1e21470faa0c4d50365",
+        "semantic_sha256": "07f0980ae36ab8d3a195c4f49e0674fcce9e975bf560af5115e9f0ded6cbe4aa",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/XiaoMi_domain_a310bcfae3cf3772.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-01T06:33:09+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "e9ce76a6773c5b1b8d299af97a78e672017365cb395aa8b166c875c077364874",
+        "bytes_sha256": "6060c9d9b35baf633583142137006a01fefc77dbe6a5620f825fdf9c7464c8bb",
+        "semantic_sha256": "a263117cb91b7cd63ccc29d81f9be59c992796f6f3d3210f176c99e7c8d1375c",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-mrs",
+      "label": "domain(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/XiaoMi_domain-mrs_80c9220c6b0237cc.mrs",
+      "binary": true,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "ad3a47773bba59447e5d2ea1c3d4679e7e4f3d5133ebf596ce4a0c2a7870ff37",
+        "bytes_sha256": "043c5002d214ffeef2fe6c5a86c5d90adfbbd45bc0eca7109f35f926fbb5c204",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr",
+      "label": "ipcidr",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/XiaoMi_ipcidr_1f1fa77f2b4279f4.yaml",
+      "binary": false,
+      "role": "ipcidr",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-01T06:33:09+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "42d682d061e2dbaeff7ee7b9cc34730cf44cad372ccd2108c5691b83893a4c60",
+        "bytes_sha256": "f24156bef453a7781a6006d847c800b399859141c4e32afba27fc4af67e0b29e",
+        "semantic_sha256": "99e7a8eaa814f3ab312c136eee51a69f126add37a949531e2e465f8783dd9c45",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr-mrs",
+      "label": "ipcidr(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/XiaoMi_ipcidr-mrs_e0e25d518bab458f.mrs",
+      "binary": true,
+      "role": "ipcidr",
+      "recommended": false,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "38bc49ebc876e7fcbe5efa3b980d6632480bd911c604664ec9d10bc10c8f4825",
+        "bytes_sha256": "4ccabfaacdf87173895189e12f205810cc7361a2dcd99efd12e06a9f25606ad9",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/XiaoMi_classical-rest_d57e3c81490d5ac3.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-01T06:33:09+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "bc785c4c5d7c7e6dc90f226045495e2a62c0b6100b330619620a317428b0d7b5",
+        "bytes_sha256": "460cc478c524ccdc88a94640f1be91e212999d6441348715564b197133fe756d",
+        "semantic_sha256": "631ed792525e3ddf1aab73fba7a851e952c1ed4fae90496618ecc795d6d192ca",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/MI.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Xiaomi.list"
+  ]
+}

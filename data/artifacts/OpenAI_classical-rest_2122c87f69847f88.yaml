@@ -1,0 +1,21 @@
+# NAME: OpenAI
+# AUTHOR: MagicRule
+# REPO: https://magicrule.pages.dev
+# UPDATED: 2026-11-28 18:26:41
+# BEHAVIOR: classical
+# DOMAIN-KEYWORD: 4
+# DOMAIN-REGEX: 1
+# IP-ASN: 1
+# PROCESS-NAME: 4
+
+payload:
+- 'DOMAIN-KEYWORD,chatgpt'
+- 'DOMAIN-KEYWORD,chatgpt-async-webps-prod'
+- 'DOMAIN-KEYWORD,codex'
+- 'DOMAIN-KEYWORD,openai'
+- 'DOMAIN-REGEX,^chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com$'
+- 'IP-ASN,401518,no-resolve'
+- 'PROCESS-NAME,ChatGPT'
+- 'PROCESS-NAME,Codex'
+- 'PROCESS-NAME,chatgpt'
+- 'PROCESS-NAME,codex'

@@ -1,0 +1,85 @@
+{
+  "generated_at": "2027-01-01T11:21:26.313803+00:00",
+  "client": "Stash",
+  "rule": "Microsoft",
+  "rule_updated_at": "2027-01-01T19:21:25+08:00",
+  "source_rule_updated_at": "2027-01-01T11:21:19.251759+00:00",
+  "type_counts": {
+    "DOMAIN-REGEX": 1,
+    "DOMAIN-SUFFIX": 786,
+    "DOMAIN-KEYWORD": 4,
+    "DOMAIN-WILDCARD": 1,
+    "PROCESS-NAME": 2,
+    "DOMAIN": 103,
+    "USER-AGENT": 3
+  },
+  "total_line_count": 900,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_classical_935325d09e91ba28.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T19:21:25+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "76a66beede23444f054debacc8590262be2b0961470180cf478eaba38163067d",
+        "bytes_sha256": "8bfbc2228f19f1c5e81fb00d233b787fbeb0886b816200c3e318d3bb5d343668",
+        "semantic_sha256": "4a4a72801b8321a2e6a2a57df5c14a078abdea5f61429c09673f38413d80e24e",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_domain_84be2433c281b655.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-01T19:21:24+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "b0b75cbcbf9d294eaa856fbbe53b3bb9206a5a9f243e138084f6785ac2752abb",
+        "bytes_sha256": "1a096cceebc5d594b3ef6dd03e937e50ec4acec0f4795ec31865c3d422c14cf6",
+        "semantic_sha256": "8aca1884d54dea218affc3528f330b42f7bf51d7732e8190ccd23b96d4436dd5",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_classical-rest_d6e01faf54855ff5.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-01T19:21:25+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "003a9bdf59e7497a4222fec1910ba315e83d6b4bb8cba54cc56fad2a381631d5",
+        "bytes_sha256": "79d08a8066100e41389f1e4e3f27a639f4f86279acb7eec78c3ff6c723c95095",
+        "semantic_sha256": "81e30287b981c77c00ecb53d87fa0fd124c5a7696a0e5bdf788de5e34b1981da",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Microsoft.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Microsoft.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Microsoft.list",
+    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Microsoft.yaml",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Microsoft.list"
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "generated_at": "2026-12-28T11:05:37.292014+00:00",
+  "client": "Mihomo",
+  "rule": "YouTube",
+  "rule_updated_at": "2026-12-28T19:05:35+08:00",
+  "source_rule_updated_at": "2026-12-28T11:05:23.240905+00:00",
+  "type_counts": {
+    "DOMAIN": 8,
+    "DOMAIN-KEYWORD": 1,
+    "DOMAIN-SUFFIX": 194,
+    "DOMAIN-WILDCARD": 3,
+    "IP-CIDR": 2,
+    "IP-CIDR6": 1
+  },
+  "total_line_count": 209,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_classical_59b6d0fe3b15c19e.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-28T19:05:35+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "080d240484bf2424f67db42102c81342b68f0d28c038b7298b25f805d12a2318",
+        "bytes_sha256": "5ec6aca3921de26b1fdda45ebd72a7778fa530e90ee00aff9589c8591d6a478b",
+        "semantic_sha256": "74237a5ec74d59e548ac0b7a33263534830bfc871179d417aae7ea8831dda83b",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_domain_e14897791ce29ba9.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-28T19:05:35+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "905f3363d0fa4c4bbded8430f54225543f5ecdf50bf6e351a885ac84a73ba768",
+        "bytes_sha256": "e6e950b3789b176ed716ab13639384268982ea72629d06f1b49f7fb8e88a5138",
+        "semantic_sha256": "ea2251bb8285bc26c84eebb0c2cdfde8693718e1c1185bd08ad8e2dedbad9506",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-mrs",
+      "label": "domain(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_domain-mrs_22fc66e136f696db.mrs",
+      "binary": true,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "80b340b6afc6703be1d6eedc61318587b343f608bd1aff69d702292934e0b40b",
+        "bytes_sha256": "91adeabe176f0080e5a3f84d3fb99ec65f0e6e5e0697d02cd0894c091695ce86",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr",
+      "label": "ipcidr",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_ipcidr_cd6dee00b5d3bfcb.yaml",
+      "binary": false,
+      "role": "ipcidr",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-28T19:05:35+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "e9ff59d6d4f2065044271f0a63d5e287a77d21d5cc8b200a719c9c50fb270f65",
+        "bytes_sha256": "536a6b00a59220a2e258f54c721f64695864e443f619019f50c691729ac77824",
+        "semantic_sha256": "1afd4d9ee5932d0e1ea23e5c575c4c1f2761b1f2cd6e00232cbf062baf23dd7d",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr-mrs",
+      "label": "ipcidr(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_ipcidr-mrs_7c135669f9de040e.mrs",
+      "binary": true,
+      "role": "ipcidr",
+      "recommended": false,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "cd37891019879b4c63f700ea8ec734a4b2d983655b43b5f34f704b9b4a3ba2e8",
+        "bytes_sha256": "cae1e3dce31a1e3ed69c5533b091d4b37b064d17bfdaf71439c21e42b6bc7749",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_classical-rest_c22376ea72a7e3af.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-28T19:05:35+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "1bb1461b746155eebeff4eda77a29416521ea8d6dbb885aa438a4291032b643b",
+        "bytes_sha256": "56d7e36569d6655270f17b14ab3cd132f1327c4f0abdbef8e522ff752958bf35",
+        "semantic_sha256": "354775c024cb7153990af1bf471525f357f2049c589bdd260f97d5723f83d59f",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/YouTube.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list",
+    "https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/YouTube.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/YouTube.list"
+  ]
+}

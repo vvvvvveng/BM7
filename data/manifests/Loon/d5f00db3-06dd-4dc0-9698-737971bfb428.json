@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-28T03:54:51.389298+00:00",
+  "client": "Loon",
+  "rule": "OpenAI",
+  "rule_updated_at": "2026-12-28T11:54:43+08:00",
+  "source_rule_updated_at": "2026-12-23T13:58:36.425822+00:00",
+  "type_counts": {
+    "DOMAIN": 24,
+    "DOMAIN-KEYWORD": 4,
+    "DOMAIN-SUFFIX": 23,
+    "IP-ASN": 1,
+    "IP-CIDR": 3,
+    "IP-CIDR6": 1,
+    "PROCESS-NAME": 4
+  },
+  "total_line_count": 60,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_rules_f362ba1006ae0e0c.list",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-28T11:54:43+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "18d093d2ca2905a77ca5815a449f4dc3dcdf6bd61d47a2fa122e62658b3e6047",
+        "bytes_sha256": "f08a6d4bad0180164d5abaddbbb31e8004f17afb0eef0bfc7c1d912999bc244f",
+        "semantic_sha256": "bf2660ed2240adc46bdbb0bacc87402fa9693c2275df1b8c5bfe5ec06f5fd16f",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/openai.list",
+    "https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/refs/heads/master/OpenAI.yaml"
+  ]
+}

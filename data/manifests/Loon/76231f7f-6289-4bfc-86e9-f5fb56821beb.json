@@ -1,0 +1,47 @@
+{
+  "generated_at": "2026-12-31T22:49:17.063898+00:00",
+  "client": "Loon",
+  "rule": "Google",
+  "rule_updated_at": "2027-01-01T06:49:12+08:00",
+  "source_rule_updated_at": "2026-12-30T21:55:34.290219+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 982,
+    "DOMAIN-KEYWORD": 7,
+    "IP-CIDR": 2,
+    "PROCESS-NAME": 4,
+    "DOMAIN": 257
+  },
+  "total_line_count": 1252,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_0804a8c31c599a1e.list",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T06:49:12+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "c12fe7b56ed3816214e8ba22fe9f8788b42e3cde321d21d0cdd627a0ea50d558",
+        "bytes_sha256": "a4f4efa1561a247e82a29f566c98e7a559f92e4d67cbc25f2fbef356d7ea8a1a",
+        "semantic_sha256": "4e81320f5a928c193d1ba536670c686f509e7d44154fc05e8e1231d16d8696a1",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "不含有Youtube分流规则",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Google.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Google.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Google.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Google.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/google.txt",
+    "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/google.txt",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Google.list"
+  ]
+}

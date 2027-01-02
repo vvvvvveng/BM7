@@ -1,0 +1,44 @@
+{
+  "generated_at": "2026-12-28T03:55:02.011046+00:00",
+  "client": "Egern",
+  "rule": "OpenAI",
+  "rule_updated_at": "2026-12-28T11:55:01+08:00",
+  "source_rule_updated_at": "2026-12-23T13:58:36.878133+00:00",
+  "type_counts": {
+    "asn_set": 1,
+    "domain_keyword_set": 4,
+    "domain_regex_set": 1,
+    "domain_set": 24,
+    "domain_suffix_set": 23,
+    "ip_cidr6_set": 1,
+    "ip_cidr_set": 3
+  },
+  "total_line_count": 57,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "yaml",
+      "url": "https://rule2-ze9.pages.dev/data/_shared/artifacts/OpenAI_rules_23894a299a003b70.yaml",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-12-28T11:55:01+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "7515664ee09bcf0fdbc31f793dfbbeea121df33cf9722208fa4ea6dad8a4e15e",
+        "bytes_sha256": "08d92f4194c4139d363016ecdbd45c3c4fb5175839d25ead03bf2bf8c4055d70",
+        "semantic_sha256": "99758c43c6c1d2a0983c39cc16216fb6f8cc287075c52f0829dd68513af7b43a",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/openai.list",
+    "https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/refs/heads/master/OpenAI.yaml"
+  ]
+}

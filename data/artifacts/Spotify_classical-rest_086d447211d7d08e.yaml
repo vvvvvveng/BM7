@@ -1,0 +1,14 @@
+# NAME: Spotify
+# AUTHOR: MagicRule
+# REPO: https://magicrule.pages.dev
+# UPDATED: 2026-11-28 18:27:28
+# BEHAVIOR: classical
+# DOMAIN-KEYWORD: 4
+# PROCESS-NAME: 1
+
+payload:
+- 'DOMAIN-KEYWORD,-spotify-'
+- 'DOMAIN-KEYWORD,-spotify-com'
+- 'DOMAIN-KEYWORD,spotify'
+- 'DOMAIN-KEYWORD,spotify.com'
+- 'PROCESS-NAME,com.spotify.music'

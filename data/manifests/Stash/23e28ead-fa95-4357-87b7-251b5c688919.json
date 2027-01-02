@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-11-28T10:19:09.334125+00:00",
+  "client": "Stash",
+  "rule": "NetEaseMusic",
+  "rule_updated_at": "2026-11-28T18:19:08+08:00",
+  "source_rule_updated_at": "2026-07-26T07:37:13.768339+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 13,
+    "IP-CIDR": 35,
+    "DOMAIN": 1,
+    "USER-AGENT": 3
+  },
+  "total_line_count": 52,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/NetEaseMusic_classical_78fd3c63ad6bf2ff.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-11-28T18:19:08+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "b19236278b50928876efb9da3bf41e7c150484bd4861c175007d892862ccc437",
+        "bytes_sha256": "bae733c5d1be7fd6fcb7a851c3e95dc3b91fe8ac44b20142b60805072e74b363",
+        "semantic_sha256": "1b75e4dfdda3c68dda990ebae484a5c89ad4879a4cba5ccd14da1942282b8b55",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/NetEaseMusic_domain_c243f30524a47eb4.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-11-28T18:19:08+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "066f2b5bf7495c3f9e72bea3ba563fa0b1c560a5e8a4cb0c0ad6b5a1038f788b",
+        "bytes_sha256": "0d06212e40ae4b232ca43160a99c5108b2aa3e219fa8e7c9a86cd5c223b5dc4e",
+        "semantic_sha256": "c28b8972a564956ef392b048cc229b6dce2e9a72e92e0f6751ffdd3e47105832",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr",
+      "label": "ipcidr",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/NetEaseMusic_ipcidr_a7c2736710608cde.yaml",
+      "binary": false,
+      "role": "ipcidr",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-11-28T18:19:08+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "f5edf2c7f94b8ca2e20dc22d53bf7de64680506ec9fdfad81718e04786f45f04",
+        "bytes_sha256": "ccaf4f8c22c34e927b4f1b002ec6da48400d04eab33fff129e65160a74472a0b",
+        "semantic_sha256": "e7d34bcd47eb06cd81c3b21ec46284ea297c1b755ac7b59ea889663fe418475c",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/NetEaseMusic_classical-rest_5d71eec28bb1e362.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-11-28T18:19:08+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "df06c57597fb24b79d1e46e5fc20ccfbcec500638f6db73e8b6d10114d91df0b",
+        "bytes_sha256": "56ec512c0f1d4251dbe547398e6cbb5c98d137cac00a84e4e126a918a8354e5e",
+        "semantic_sha256": "c0c09d7dd5189a92520817fa560213fcc8a964c8e9980c1be46c063ea8bf42d0",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/NetEaseMusic.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/NetEaseMusic.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/NeteaseMusic.list",
+    "https://raw.githubusercontent.com/Mazetsz/ACL4SSR/master/Clash/NetEaseCloudMusic.list",
+    "https://ruleset.skk.moe/List/non_ip/neteasemusic.conf"
+  ]
+}

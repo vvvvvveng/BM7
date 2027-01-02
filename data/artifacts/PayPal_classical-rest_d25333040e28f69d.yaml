@@ -1,0 +1,11 @@
+# NAME: PayPal
+# AUTHOR: MagicRule
+# REPO: https://magicrule.pages.dev
+# UPDATED: 2026-11-28 18:23:49
+# BEHAVIOR: classical
+# DOMAIN-KEYWORD: 1
+# USER-AGENT: 1
+
+payload:
+- 'DOMAIN-KEYWORD,paypal'
+- 'USER-AGENT,PayPal*'

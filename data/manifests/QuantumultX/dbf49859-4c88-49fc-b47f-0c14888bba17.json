@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-11-28T10:26:57.125229+00:00",
+  "client": "QuantumultX",
+  "rule": "Hijacking",
+  "rule_updated_at": "2026-11-28T18:26:57+08:00",
+  "source_rule_updated_at": "2026-07-26T06:31:02.435668+00:00",
+  "type_counts": {
+    "IP-CIDR": 43,
+    "HOST-SUFFIX": 177,
+    "HOST": 1
+  },
+  "total_line_count": 221,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Hijacking_rules_be4d7c0675c30a45.list",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-11-28T18:26:57+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "277a85511f380936dbe6198388c226eee5cfff0f76939b6cb2d86fbe976ce9cf",
+        "bytes_sha256": "16bd16f1c33db7a799bf047eb25b83251608b175e311f37abe82782ee138865b",
+        "semantic_sha256": "e2a0da54070247f3ddef391a31bd781e6579f0dbbf588f83dafe684a6fa0e534",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/Hijacking.list"
+  ]
+}

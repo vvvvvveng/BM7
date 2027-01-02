@@ -1,0 +1,136 @@
+{
+  "generated_at": "2027-01-01T20:31:20.634572+00:00",
+  "client": "Stash",
+  "rule": "Advertising",
+  "rule_updated_at": "2027-01-02T04:30:48+08:00",
+  "source_rule_updated_at": "2027-01-01T20:20:09.825544+00:00",
+  "type_counts": {
+    "DOMAIN": 17757,
+    "DOMAIN-KEYWORD": 215,
+    "DOMAIN-SUFFIX": 244347,
+    "DOMAIN-WILDCARD": 22,
+    "IP-ASN": 15,
+    "IP-CIDR": 1021,
+    "IP-CIDR6": 5,
+    "URL-REGEX": 11,
+    "USER-AGENT": 1
+  },
+  "total_line_count": 263394,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_classical_811bc8f5d69a9062.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-02T04:30:46+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "f9dfe36735155fcc72732bd251ee37e05da75f7db730d7600be594c2dcd30b23",
+        "bytes_sha256": "8e8fab9488971d7219ea6d9ec04149e4e38518444d6f90bb395b5a5da0f1a62b",
+        "semantic_sha256": "3ed6513d87f885ec881bc0843bfa5007e2b1134f57624981022c45109ca36592",
+        "normalized_header_lines": 5,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_domain_70a0c74c0a76cd88.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-02T04:30:10+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "5586c0916a632b7bde388db75b7e8b00c4959bf456089b702ec6dae353a52677",
+        "bytes_sha256": "b5c9ff8f2a4794e4d15d2837f9b992485a8986442e57c224c6a894831468b3a0",
+        "semantic_sha256": "7ece08cca2be3a7a0095e958e713e0c17fb043abf628d09507b09dadb1b2ebea",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr",
+      "label": "ipcidr",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_ipcidr_b41ba72ed630b88b.yaml",
+      "binary": false,
+      "role": "ipcidr",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-02T04:30:29+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "bc348d839164dc6675022a7411d5606051f17c28fc4147c4392583eca83ba7b3",
+        "bytes_sha256": "002ae8dfb9e7b8cdfc73d7aeaebf118c0eaf11bf7b08749f0571c54c4ba1d87a",
+        "semantic_sha256": "51300abd69bc36fbd98b94387666266b8d8eb8f3a701de7e12aa7004a293d4ef",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_classical-rest_ad2a3bc884415710.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-02T04:30:48+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "03ad161951ed473b04b964ad120ba29528dd1051fa936de145583cf866ca029d",
+        "bytes_sha256": "51d65da2760880eb6820db10a58387b68801d803b6b84d63dde36759b9cd786d",
+        "semantic_sha256": "2439caea7f76039f9470ae3f2784e50935285cb53c82a2cf45ccd23596654062",
+        "normalized_header_lines": 5,
+        "shared": true
+      }
+    },
+    {
+      "key": "mitm",
+      "label": "MITM",
+      "ext": "stoverride",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_mitm_2609b5c0c8545cc0.stoverride",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "b1bbc97945096b094103ab85bf0d3752e895f549b5a1d8d5648d564e8b5031d7",
+        "bytes_sha256": "bfd4aba4666d5e65460cff40361ec6bc5c5674130e7de4389d81fd6c5a2507de",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    }
+  ],
+  "description": "可能存在部分误拦截，建议搭配放行规则进行修正。",
+  "providers": [
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyList.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanEasyListChina.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/BanProgramAD.list",
+    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/ad-domains.list",
+    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Custom/video-ad.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt",
+    "https://raw.githubusercontent.com/an0na/R/master/Filter/AdBlock.list",
+    "https://raw.githubusercontent.com/limbopro/Adblock4limbo/main/Adblock4limbo.list",
+    "https://raw.githubusercontent.com/scomper/surge-list/master/adblock.list",
+    "https://raw.githubusercontent.com/scomper/surge-list/master/reject.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/AdReject.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/Hijacking.list",
+    "https://ruleset.skk.moe/List/domainset/reject.conf",
+    "https://ruleset.skk.moe/List/ip/reject.conf",
+    "https://ruleset.skk.moe/List/non_ip/reject-drop.conf",
+    "https://ruleset.skk.moe/List/non_ip/reject-no-drop.conf",
+    "https://ruleset.skk.moe/List/non_ip/reject.conf"
+  ]
+}

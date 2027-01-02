@@ -1,0 +1,23 @@
+# NAME: Microsoft
+# AUTHOR: MagicRule
+# REPO: https://magicrule.pages.dev
+# UPDATED: 2027-01-01 19:21:25
+# BEHAVIOR: classical
+# DOMAIN-KEYWORD: 4
+# DOMAIN-WILDCARD: 1
+# DOMAIN-REGEX: 1
+# USER-AGENT: 3
+# PROCESS-NAME: 2
+
+payload:
+- 'DOMAIN-KEYWORD,1drv'
+- 'DOMAIN-KEYWORD,microsoft'
+- 'DOMAIN-KEYWORD,onedrive'
+- 'DOMAIN-KEYWORD,skydrive'
+- 'DOMAIN-WILDCARD,onedrive.*'
+- 'DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$'
+- 'USER-AGENT,Microsoft*'
+- 'USER-AGENT,OneDrive*'
+- 'USER-AGENT,OneDriveiOSApp*'
+- 'PROCESS-NAME,OneDrive'
+- 'PROCESS-NAME,OneDriveUpdater'

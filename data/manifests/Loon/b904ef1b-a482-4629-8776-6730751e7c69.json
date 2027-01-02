@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-23T14:47:48.123503+00:00",
+  "client": "Loon",
+  "rule": "Facebook",
+  "rule_updated_at": "2026-12-23T22:47:46+08:00",
+  "source_rule_updated_at": "2026-10-09T15:59:07.557335+00:00",
+  "type_counts": {
+    "DOMAIN": 1,
+    "DOMAIN-KEYWORD": 2,
+    "DOMAIN-SUFFIX": 552,
+    "IP-ASN": 1,
+    "IP-CIDR": 36
+  },
+  "total_line_count": 592,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Facebook_rules_d466caed63d7550c.list",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-23T22:47:46+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "c589640995569166c554ae0ee712368bc814f5f620110a1c5c5eaaf69b02635d",
+        "bytes_sha256": "c4ff47637595cc19ea6d58e68d13a3adea919e936cae6de9bb857142bce01643",
+        "semantic_sha256": "b27f70dcbff672bbb24ae4e2e4b85d88adcd316d4d07cbefc015ffe27a32e2bd",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Facebook.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Facebook.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Facebook.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Facebook.list",
+    "https://raw.githubusercontent.com/tkzc11/QX-Rules/main/Meta.list"
+  ]
+}

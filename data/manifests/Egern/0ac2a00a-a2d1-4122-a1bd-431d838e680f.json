@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-31T22:33:21.661215+00:00",
+  "client": "Egern",
+  "rule": "XiaoMi",
+  "rule_updated_at": "2027-01-01T06:33:21+08:00",
+  "source_rule_updated_at": "2026-12-31T22:33:02.741499+00:00",
+  "type_counts": {
+    "domain_suffix_set": 184,
+    "ip_cidr_set": 15
+  },
+  "total_line_count": 199,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "yaml",
+      "url": "https://rule2-ze9.pages.dev/data/_shared/artifacts/XiaoMi_rules_5b3f76420985050d.yaml",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2027-01-01T06:33:21+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "a06d812fee1c6cc1575c2a8a03008501dfa50ee2f308bba9f52ac5ed84e64fc8",
+        "bytes_sha256": "427bd129bb771e525b1ee3675cc6f62000ed231de8072e81a2e17c723bb2b1b6",
+        "semantic_sha256": "e59fd2437f7895b443b2c54f036c51ab47250830c6937c954343b6dc9c346288",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/MI.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Xiaomi.list"
+  ]
+}

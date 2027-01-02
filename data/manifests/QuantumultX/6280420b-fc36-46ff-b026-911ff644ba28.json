@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-30T03:08:17.657704+00:00",
+  "client": "QuantumultX",
+  "rule": "Telegram",
+  "rule_updated_at": "2026-12-30T11:08:15+08:00",
+  "source_rule_updated_at": "2026-12-23T14:45:55.520766+00:00",
+  "type_counts": {
+    "IP6-CIDR": 7,
+    "IP-CIDR": 25,
+    "IP-ASN": 5,
+    "HOST-SUFFIX": 26,
+    "HOST-KEYWORD": 1
+  },
+  "total_line_count": 64,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Telegram_rules_d7c1725f903c116d.list",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-12-30T11:08:15+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "2e6ce7f1964f3633b6d6544728043efc76e5dc4fde8101d3a0681e33131321b0",
+        "bytes_sha256": "3bc3c2f05082ed81321430fa8dfbcd4da2480dbc072d4914e8c1c2bd08f0427c",
+        "semantic_sha256": "1a17aca9f58156cf177917b18033e02dabeaa285ece70870ef4b3a92d046ccd9",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://core.telegram.org/resources/cidr.txt",
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Telegram.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Telegram.list",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Telegram.list",
+    "https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/Telegram.list",
+    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/App/social/Telegram.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Telegram.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Telegram.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/telegramcidr.txt",
+    "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/telegramcidr.txt",
+    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Telegram.yaml",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Telegram.list",
+    "https://ruleset.skk.moe/List/ip/telegram.conf",
+    "https://ruleset.skk.moe/List/non_ip/telegram.conf"
+  ]
+}

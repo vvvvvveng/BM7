@@ -1,0 +1,78 @@
+{
+  "generated_at": "2026-12-31T22:33:11.194799+00:00",
+  "client": "Surge",
+  "rule": "XiaoMi",
+  "rule_updated_at": "2027-01-01T06:33:07+08:00",
+  "source_rule_updated_at": "2026-12-31T22:33:02.587549+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 184,
+    "IP-CIDR": 15,
+    "PROCESS-NAME": 2
+  },
+  "total_line_count": 201,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/XiaoMi_rules_31bc8263af45400b.list",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-01T06:33:06+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "146afac021b56ec8cd6f1a63d7db669ccc3af733c5d5526c94c4cf588d8c9a33",
+        "bytes_sha256": "b00003104d8c654d4bd6ffa776c0d4d56d2ad947e41017a9a37e2d84cc0bcc4e",
+        "semantic_sha256": "ab0c0fb9ca5dc836312008dcc3c5682629b9c74e1a316db3b3048dd0272a82f8",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-set",
+      "label": "DOMAIN-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/XiaoMi_domain-set_92792a1eaf07b2df.list",
+      "binary": false,
+      "role": "domain-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-01T06:33:07+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "549d514ff0ac3beff5cd36c9599cc0b16d8ec5573fb6feb0450cca66004c7f79",
+        "bytes_sha256": "4f16ced0a8ee87fd0c9b20a6045ee8aba0b7994cef2fd9d63d02cf830e02aefa",
+        "semantic_sha256": "862cc33f8b402d42e114365df8ae341253cfd9312cdab6c0e668fa775d7eaba8",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "rule-set",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/XiaoMi_rule-set_b806be42974b74c4.list",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-01T06:33:07+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "617123f86be6426fb15aba261b0a0cb517d66383719352ac0d58f95e3758fc4f",
+        "bytes_sha256": "3c53643e8f199c784a9ea02f8d92886f104d00eafed88de4d351f5e03a34e7db",
+        "semantic_sha256": "a6f9991f73a2db5ea5247217853d2c77f0c00b7ba4c323228eddf57f8f4a5e93",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/MI.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Domestic-Services/Xiaomi.list"
+  ]
+}

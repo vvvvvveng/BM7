@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-30T08:02:02.964803+00:00",
+  "client": "Egern",
+  "rule": "Apple",
+  "rule_updated_at": "2026-12-30T16:02:02+08:00",
+  "source_rule_updated_at": "2026-12-30T08:01:41.678732+00:00",
+  "type_counts": {
+    "domain_wildcard_set": 15,
+    "domain_set": 282,
+    "ip_cidr6_set": 3,
+    "domain_suffix_set": 1644,
+    "user_agent_set": 5,
+    "domain_keyword_set": 5,
+    "ip_cidr_set": 10
+  },
+  "total_line_count": 1964,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "yaml",
+      "url": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Apple_rules_82fca435b0a84450.yaml",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-12-30T16:02:02+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "bb5dc563166eaf45815888b77679e0502f1949b552e993e33d5d2a7b671b8b91",
+        "bytes_sha256": "f35c52e85f35826e328794b76355fc5d1692a8191dc96a3248d2f02cf484b67e",
+        "semantic_sha256": "8e301e1cdbb72927bd8a51edd62f154115c18b00fc3c7a66beed916b188f7a93",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Apple.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Apple.list",
+    "https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Apple.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/apple.txt",
+    "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/apple.txt",
+    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Apple.yaml",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Apple.list",
+    "https://ruleset.skk.moe/List/non_ip/apple_services.conf"
+  ]
+}

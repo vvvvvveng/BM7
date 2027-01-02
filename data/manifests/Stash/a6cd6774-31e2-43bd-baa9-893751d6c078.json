@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-30T08:01:52.177117+00:00",
+  "client": "Stash",
+  "rule": "Apple",
+  "rule_updated_at": "2026-12-30T16:01:51+08:00",
+  "source_rule_updated_at": "2026-12-30T08:01:41.802123+00:00",
+  "type_counts": {
+    "IP-CIDR6": 3,
+    "DOMAIN-SUFFIX": 1644,
+    "DOMAIN-KEYWORD": 5,
+    "IP-CIDR": 10,
+    "DOMAIN-WILDCARD": 15,
+    "PROCESS-NAME": 9,
+    "DOMAIN": 282,
+    "USER-AGENT": 5
+  },
+  "total_line_count": 1973,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Apple_classical_7c359a11166a9fda.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-30T16:01:51+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "4926d5a25c1a1f2b95d20902f987f4baab99d6379edbc2100399a228f26b9d47",
+        "bytes_sha256": "0d6a96c77c0c7e9b3e3837b2af429bdd60449a573a57ea997efb6c18f1f13b2a",
+        "semantic_sha256": "3686c8fd51303219e475eedd105bf11d3115d38ec202d2b7aa262937db44dc4b",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Apple_domain_26730f39b26ef029.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-30T16:01:49+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "d0f9be1cf82605da995000c7607e2d419efd79f7f01e4ec106d9aaf33c094c50",
+        "bytes_sha256": "cfe1a695f6592f3aa83ce75d68a1e41b0adba5576b993649ab6d002ab1c41936",
+        "semantic_sha256": "0c6a56d6d55633e69d65b8f2c55ad85ac1a3cec12e93819bb6f2c695bdb7dd15",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr",
+      "label": "ipcidr",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Apple_ipcidr_b85874618d51ed14.yaml",
+      "binary": false,
+      "role": "ipcidr",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-30T16:01:49+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "6aed330d8b4fa475f8852504e116b7eb9147d61ab75bc4829abae186030cc9f1",
+        "bytes_sha256": "ab0478e8bbe218c683d0a031cb1bc242f3ca7077f2834bd26cf5ee35255561e1",
+        "semantic_sha256": "21deb0d7ae10a323c1b154081344bd86e100d5ad65bf519b363747385ccf96ac",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Apple_classical-rest_5c418885f6f6831c.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-30T16:01:51+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "9a7752fce08f271687eabcbb67e2000474812c81fc7c4cbe4e17270b310b285c",
+        "bytes_sha256": "fc955bc0c5181388e7d2aa0438b65b0ef419bd8a55b25328ddd48492ceaecace",
+        "semantic_sha256": "08401ebfa612dcd239da98d2fbded9d90981b0a1b6f916d6b82386e19fe5e56e",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/Apple.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Apple.list",
+    "https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Apple.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/apple.txt",
+    "https://raw.githubusercontent.com/Loyalsoldier/surge-rules/release/ruleset/apple.txt",
+    "https://raw.githubusercontent.com/dler-io/Rules/main/Clash/Provider/Apple.yaml",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Apple.list",
+    "https://ruleset.skk.moe/List/non_ip/apple_services.conf"
+  ]
+}

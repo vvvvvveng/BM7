@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-12-30T17:27:50.511013+00:00",
+  "client": "Mihomo",
+  "rule": "Twitter",
+  "rule_updated_at": "2026-12-31T01:27:49+08:00",
+  "source_rule_updated_at": "2026-12-30T17:27:42.832416+00:00",
+  "type_counts": {
+    "DOMAIN": 2,
+    "DOMAIN-KEYWORD": 1,
+    "DOMAIN-SUFFIX": 27,
+    "IP-CIDR": 8
+  },
+  "total_line_count": 38,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Twitter_classical_d405159ccf6c8682.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-31T01:27:48+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "de56d628af7d6880a191943672ec2e9bcb1ba2b1a58f22f6a32e7caf438ff24e",
+        "bytes_sha256": "2c7620bc28334e18afce305928dd670cfcc2cf9c4d7c0009779174610801feed",
+        "semantic_sha256": "138d50ade407c474ab6c0fe18094cd6721eecf5a4ff401f1a83418d78a821fb8",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Twitter_domain_a1badbb620eea298.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-31T01:27:48+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "8426dd4144d478a761007999fb9ca4f801e51baec55bfbae38017bb6511ced2a",
+        "bytes_sha256": "c625dfd2bf2dd4814dfbb659d2d18fb63a1e0f896a70d85e100cadbd4c95ae33",
+        "semantic_sha256": "28e7d56dded7efdd1d38b9b320f101534d099841d2868361fdb30ec35d098760",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-mrs",
+      "label": "domain(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Twitter_domain-mrs_b37af350e0188c48.mrs",
+      "binary": true,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "7fae079e68bc660bfd882ddb2e9cef841c42c03f4290613383161909df3ce7bb",
+        "bytes_sha256": "c482cc487b1b63ec55e8ecb2df76d0ff639ddd52612f0966986db638aaf38c2c",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr",
+      "label": "ipcidr",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Twitter_ipcidr_5cfa0ebce47f47ac.yaml",
+      "binary": false,
+      "role": "ipcidr",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-31T01:27:48+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "220bbea038abd0cba2cd1601d42d8d7a3c75d75abc1318ecfb56501cc10e8431",
+        "bytes_sha256": "747c67680db8f7430d42dd455a3a855db07022138e52647360c6efc281813440",
+        "semantic_sha256": "0044143cbfa80f1ae5a982868d1fcaf1725c7a5c3f5b9e6ba3b1bab6b9c00dd2",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "ipcidr-mrs",
+      "label": "ipcidr(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Twitter_ipcidr-mrs_bdd5f8f2e22081e6.mrs",
+      "binary": true,
+      "role": "ipcidr",
+      "recommended": false,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "44333970b037ce0f3e2ba249326373e4eb9df78884eaf24a95d75bdc379ad7be",
+        "bytes_sha256": "7885e0de06e22527850c51f3f9abe41b2d4567ae073ec2d7b7af9e3082830425",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Twitter_classical-rest_4c6781e97842048d.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-31T01:27:49+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "d4bd3e76d23b339507710872164b1ed3cff0338a8088e56941a48cca714f17af",
+        "bytes_sha256": "89d5013efb51385127aa95c93a824a9b184d2501c66488e2f040dd3b24fd5fd6",
+        "semantic_sha256": "5e7edec2ff8a69294e0d3d3d4433a1b18625c211e0da0c81f278ec541e9ccb06",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Twitter.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Twitter.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Twitter.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/SNS/Twitter.list"
+  ]
+}

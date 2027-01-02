@@ -1,0 +1,104 @@
+{
+  "generated_at": "2027-01-01T22:37:37.598569+00:00",
+  "client": "Mihomo",
+  "rule": "Global",
+  "rule_updated_at": "2027-01-02T06:37:31+08:00",
+  "source_rule_updated_at": "2026-12-31T03:35:27.048502+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 20339,
+    "DOMAIN-KEYWORD": 41,
+    "DOMAIN-WILDCARD": 61,
+    "PROCESS-NAME": 8,
+    "DOMAIN": 1863
+  },
+  "total_line_count": 22312,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Global_classical_84d7c926159da35f.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2027-01-02T06:37:29+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "ac949b304eeb0ce02f286c42f2c06333d3ccbc0aff4c84e624a02f24764a222f",
+        "bytes_sha256": "a159e0f5eb76f7e095d8a14b8cac355cc98cba895443a94a76b4885ee7391049",
+        "semantic_sha256": "0631348c283ceadd96956d2244c137b1e9c504302adf6d81ff09c3228b4a657f",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Global_domain_b09a4fb5fb19809c.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-02T06:37:29+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "7c07815cbf3eb3db5533d23e4f39ba6e7f38676ecd686a8e8420cdc80453d756",
+        "bytes_sha256": "eb51fd0f01544c996454d66002fbdb8ea0738b8fd4f4523a1536ef9980a42457",
+        "semantic_sha256": "b2911aad8b5c71bd65fa59b823c6f601d50d60b20d8ac90a7236c1e289e389fb",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-mrs",
+      "label": "domain(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Global_domain-mrs_11fcf4421fdad82d.mrs",
+      "binary": true,
+      "role": "domain",
+      "recommended": true,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "dd58bfc08146a43158646f79df7d15ff462cb3c0cd3ab226222153117fce6e7c",
+        "bytes_sha256": "c2bc16477e1b4a201692fd8611b093973a9f7f5e6f4319c5ef3a1387d2588e76",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Global_classical-rest_ff140587ab5f5248.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2027-01-02T06:37:31+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "4ed80d7c775d5e3aac2beeb0a6a08030571b53c021a98c2e3cd99dfc51461028",
+        "bytes_sha256": "ab3c0d54d744d2f060f4296a0e3d20893e7c467919a1f520bc7169a66fa11617",
+        "semantic_sha256": "54f022e56dbf056a737a0404ceccce401ba8f5153959948d0ab2e8b1f28b4309",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://raw.githubusercontent.com/Hackl0us/SS-Rule-Snippet/master/Rulesets/Surge/Basic/foreign.list",
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Region/Global.list",
+    "https://ruleset.skk.moe/List/domainset/cdn.conf",
+    "https://ruleset.skk.moe/List/non_ip/apple_services.conf",
+    "https://ruleset.skk.moe/List/non_ip/cdn.conf",
+    "https://ruleset.skk.moe/List/non_ip/global.conf",
+    "https://ruleset.skk.moe/List/non_ip/microsoft.conf"
+  ]
+}

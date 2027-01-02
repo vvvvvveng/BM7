@@ -1,0 +1,23 @@
+# NAME: Google
+# AUTHOR: MagicRule
+# REPO: https://magicrule.pages.dev
+# UPDATED: 2026-12-24 02:57:22
+# BEHAVIOR: classical
+# DOMAIN-KEYWORD: 7
+# DOMAIN-REGEX: 2
+# PROCESS-NAME: 4
+
+payload:
+- 'DOMAIN-KEYWORD,appspot'
+- 'DOMAIN-KEYWORD,blogspot'
+- 'DOMAIN-KEYWORD,gmail'
+- 'DOMAIN-KEYWORD,google'
+- 'DOMAIN-KEYWORD,googleads'
+- 'DOMAIN-KEYWORD,googlesource'
+- 'DOMAIN-KEYWORD,recaptcha'
+- 'DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com$'
+- 'DOMAIN-REGEX,^r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com$'
+- 'PROCESS-NAME,com.android.vending'
+- 'PROCESS-NAME,com.google.android.gms'
+- 'PROCESS-NAME,com.google.android.gsf'
+- 'PROCESS-NAME,com.google.android.play.games'

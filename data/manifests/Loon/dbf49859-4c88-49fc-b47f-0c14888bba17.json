@@ -1,0 +1,76 @@
+{
+  "generated_at": "2026-11-28T10:26:57.115167+00:00",
+  "client": "Loon",
+  "rule": "Hijacking",
+  "rule_updated_at": "2026-11-28T18:26:57+08:00",
+  "source_rule_updated_at": "2026-07-26T06:31:06.277335+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 177,
+    "IP-CIDR": 43,
+    "DOMAIN": 1
+  },
+  "total_line_count": 221,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Hijacking_rules_3d713d6d83bbf21b.list",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-11-28T18:26:57+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "8528c3063f8a3a083f4aec43853b5869b671b4bb1560dd3a151bc573a033f1dc",
+        "bytes_sha256": "6892de564c64f840109f66e3d155eb61efe365ac0531638eea4fd02ba8d15cbd",
+        "semantic_sha256": "0c8244fd2b3560f1374807c61dd52a6b255c10db82f1892427f14dd0c7e22ab7",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-set",
+      "label": "DOMAIN-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Hijacking_domain-set_1c494836560e3ebb.list",
+      "binary": false,
+      "role": "domain-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-11-28T18:26:57+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "ff3d18ef76fd950e3bcea9bac8aeedd166657eabee6fe1b5ad83e3beed2ebc4b",
+        "bytes_sha256": "ec6f274de047a42f0858730134b365949dbcf6937705905255cddb3a38306e00",
+        "semantic_sha256": "3cff46727170303b5d86c87d3ad9b9cc28cef487f44a1d257e78df532ae64911",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "rule-set",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Hijacking_rule-set_3a010420aded02dc.list",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-11-28T18:26:57+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "31f8f5211e733de679e37a353016b53bb17169c49ac399d7f69523fca755696f",
+        "bytes_sha256": "462ec4c272ca8e86d6ef999498e46e1b3b1535f1a9d8fbffbc5d484ab4c2ed0b",
+        "semantic_sha256": "8dfdf15d2a1f5eba19ef4605217af4cf4af3b8fa545a0914218a0b810c369a35",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Advertising/Hijacking.list"
+  ]
+}

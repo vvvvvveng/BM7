@@ -1,0 +1,11 @@
+# NAME: GitHub
+# AUTHOR: MagicRule
+# REPO: https://magicrule.pages.dev
+# UPDATED: 2026-12-29 16:16:23
+# BEHAVIOR: classical
+# DOMAIN-KEYWORD: 1
+# DOMAIN-REGEX: 1
+
+payload:
+- 'DOMAIN-KEYWORD,github'
+- 'DOMAIN-REGEX,^productionresultssa\d+\.blob\.core\.windows\.net$'

@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-11-28T10:29:11.003688+00:00",
+  "client": "Egern",
+  "rule": "TestFlight",
+  "rule_updated_at": "2026-11-28T18:29:10+08:00",
+  "source_rule_updated_at": "2026-07-26T06:33:05.209367+00:00",
+  "type_counts": {
+    "domain_keyword_set": 1,
+    "domain_set": 1
+  },
+  "total_line_count": 2,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "yaml",
+      "url": "https://rule2-ze9.pages.dev/data/_shared/artifacts/TestFlight_rules_63d888cf63a1b6b1.yaml",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-11-28T18:29:10+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "1c7cda859a568e92d842c7e896e6fe74f70c304f8296e6fa12f7819ca0750600",
+        "bytes_sha256": "531aa0913f714cdc581e009be4637dcc461c3e675e17ce5c085084d4302b0d56",
+        "semantic_sha256": "fee1b4c605fde83fed175fc39c356f284f00ddd0ea3e7ef399c9aa6acc85bd7d",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": []
+}

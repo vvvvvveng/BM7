@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-24T22:01:15.145567+00:00",
+  "client": "Egern",
+  "rule": "GitLab",
+  "rule_updated_at": "2026-12-25T06:01:15+08:00",
+  "source_rule_updated_at": "2026-07-26T06:29:22.503823+00:00",
+  "type_counts": {
+    "domain_set": 1,
+    "domain_suffix_set": 7
+  },
+  "total_line_count": 8,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "yaml",
+      "url": "https://rule2-ze9.pages.dev/data/_shared/artifacts/GitLab_rules_9cb866d50897da9d.yaml",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-12-25T06:01:15+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "f664e632a763cb43c0a8d9df888e18758df860e6caebf2a67be348ec7407b4dd",
+        "bytes_sha256": "5ea9d3fca0eeec30ea8b5b561737553fe6f3edd570172b49e2cb78faa5b2d262",
+        "semantic_sha256": "31525ebd8b36e57f541824bf967df4343103e079e81aefeafec65d07cfd45b8a",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Gitlab.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Gitlab.list"
+  ]
+}

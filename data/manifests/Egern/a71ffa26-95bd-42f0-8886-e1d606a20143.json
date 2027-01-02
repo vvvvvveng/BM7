@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-11-28T10:29:43.128892+00:00",
+  "client": "Egern",
+  "rule": "Instagram",
+  "rule_updated_at": "2026-11-28T18:29:43+08:00",
+  "source_rule_updated_at": "2026-07-26T06:20:45.017592+00:00",
+  "type_counts": {
+    "domain_keyword_set": 1,
+    "domain_suffix_set": 75
+  },
+  "total_line_count": 76,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "yaml",
+      "url": "https://rule2-ze9.pages.dev/data/_shared/artifacts/Instagram_rules_c5113b1959e4645b.yaml",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-11-28T18:29:43+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "35fbba9246fef2096a24d92e21eb43e27622786eee191dd3089bf663f8a5a93a",
+        "bytes_sha256": "5a397977b057d7cc5ecf46a1730ce6e65e7046cc3cd4efd25dad92e8d0764a0f",
+        "semantic_sha256": "5275326cb5acc56a63f88bc387b1efae85de76d7030290c6c7bce0875e94b9a1",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Instagram.list"
+  ]
+}

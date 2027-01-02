@@ -1,0 +1,43 @@
+{
+  "generated_at": "2026-12-28T03:54:51.377717+00:00",
+  "client": "QuantumultX",
+  "rule": "OpenAI",
+  "rule_updated_at": "2026-12-28T11:54:43+08:00",
+  "source_rule_updated_at": "2026-12-23T13:58:36.308755+00:00",
+  "type_counts": {
+    "HOST": 24,
+    "HOST-KEYWORD": 4,
+    "HOST-SUFFIX": 23,
+    "IP6-CIDR": 1,
+    "IP-ASN": 1,
+    "IP-CIDR": 3
+  },
+  "total_line_count": 56,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_rules_194f9925afa57744.list",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-12-28T11:54:43+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "792a3e14127807a255c9b7314912f160b9b1cb38b7462a445e512cf236a023e8",
+        "bytes_sha256": "f9dd0cc1417552fffd2b7afdd5fb644b0cf4ced4589753874764a3676dea4144",
+        "semantic_sha256": "c0d3a126f0f914f4d28ac1905668d4d303088b6fd4059227e350ac4f87217a83",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/surge/openai.list",
+    "https://raw.githubusercontent.com/jinxinkai/clash-ai-rules/refs/heads/master/OpenAI.yaml"
+  ]
+}

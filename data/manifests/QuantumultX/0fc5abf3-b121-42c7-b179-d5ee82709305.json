@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-12-28T11:05:37.271634+00:00",
+  "client": "QuantumultX",
+  "rule": "YouTube",
+  "rule_updated_at": "2026-12-28T19:05:33+08:00",
+  "source_rule_updated_at": "2026-12-28T11:05:17.350228+00:00",
+  "type_counts": {
+    "HOST": 8,
+    "HOST-KEYWORD": 1,
+    "HOST-SUFFIX": 194,
+    "HOST-WILDCARD": 3,
+    "IP6-CIDR": 1,
+    "IP-CIDR": 2,
+    "USER-AGENT": 2
+  },
+  "total_line_count": 211,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rules_82fafe057cef879f.list",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-12-28T19:05:33+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "37cbfea2d847d4de2fb13390e3bc00b0ff137989aa868ced8577c04c524050c4",
+        "bytes_sha256": "c9c7d6a8060d7a149c26c494d22c42efeee83b43efa682a6473120c99bba78a8",
+        "semantic_sha256": "d278ba842cf1f2750224394e84fb7247261b4d94dabf3ff44d4b920e0b66b5bd",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/Ruleset/YouTube.yaml",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/YouTube.list",
+    "https://raw.githubusercontent.com/GeQ1an/Rules/master/QuantumultX/Filter/Optional/YouTube.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/YouTube.list"
+  ]
+}

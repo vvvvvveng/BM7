@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-12-30T06:13:54.219488+00:00",
+  "client": "Mihomo",
+  "rule": "TikTok",
+  "rule_updated_at": "2026-12-30T14:13:48+08:00",
+  "source_rule_updated_at": "2026-12-30T06:12:18.908071+00:00",
+  "type_counts": {
+    "DOMAIN": 9,
+    "DOMAIN-KEYWORD": 4,
+    "DOMAIN-SUFFIX": 56,
+    "PROCESS-NAME": 1
+  },
+  "total_line_count": 70,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/TikTok_classical_c510421d706b99d3.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-30T14:13:48+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "99fe27397c985001c1f470ad106b17609f6bcd7fc56f1e9b0bf515341bccbd00",
+        "bytes_sha256": "69b489e4433ffaff91edcabe630e4a7f2476df23fb5e4874d2f25b076870c875",
+        "semantic_sha256": "f597c9a07f334b9fa1cc9d15bb4f06ea0d0d1acdaa7c9bfdd526a1c0f27c6ce6",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/TikTok_domain_d15c9df6d904b136.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-30T14:13:48+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "e8ffd7be2e5a6f0dec100549f1472d00bdb8e7a49696995ad9329df1c689a9ed",
+        "bytes_sha256": "6f9dbd6186fa15e0f99dd99115ced6580abc105f10689a3bc5be0e0a788be05d",
+        "semantic_sha256": "9dff8079cc9a902c45305ada50cf0ee55a035dc1d09e213d7dbf9094ca243434",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain-mrs",
+      "label": "domain(mrs)",
+      "ext": "mrs",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/TikTok_domain-mrs_48fd44c890a0784e.mrs",
+      "binary": true,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": null,
+      "dedupe": {
+        "mode": "exact",
+        "fingerprint": "fba21c6cf4f759a796c88c8f655b62e753811e6a09e0a8acb212778d06a558ee",
+        "bytes_sha256": "ce21999a2a4f39abc3f2ee301295fb05ff522886e1c18022c4f5949e4a0c0c64",
+        "semantic_sha256": null,
+        "normalized_header_lines": 0,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/TikTok_classical-rest_ce7e008edf07f40a.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-30T14:13:48+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "2cb218e3cab71f15d5a360ec90e3e5287bd0badaa64611ac9b2e8e18f75d07a8",
+        "bytes_sha256": "c142f8550a099238394883242d0d1a0f46b2fc8e39f1a21483065ecac7379ac6",
+        "semantic_sha256": "6078821e0ab3fc987bd3a9aa14d35787574c2cc4b82b789f938ede4f53530b63",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TikTok.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/TikTok.list",
+    "https://raw.githubusercontent.com/Semporia/Quantumult-X/master/Filter/TikTok.list"
+  ]
+}

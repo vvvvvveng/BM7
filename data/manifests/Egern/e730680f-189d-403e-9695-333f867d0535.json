@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-30T06:13:59.621108+00:00",
+  "client": "Egern",
+  "rule": "TikTok",
+  "rule_updated_at": "2026-12-30T14:13:59+08:00",
+  "source_rule_updated_at": "2026-12-30T06:12:06.304270+00:00",
+  "type_counts": {
+    "domain_keyword_set": 4,
+    "domain_set": 9,
+    "domain_suffix_set": 56,
+    "user_agent_set": 1
+  },
+  "total_line_count": 70,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "RULE-SET",
+      "ext": "yaml",
+      "url": "https://rule2-ze9.pages.dev/data/_shared/artifacts/TikTok_rules_238c2d106d165a76.yaml",
+      "binary": false,
+      "role": null,
+      "recommended": null,
+      "empty": false,
+      "updated_at": "2026-12-30T14:13:59+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "b37d9e6718be02b8bc1312226939505e74df4d43f32f10ba85c61964a2e83803",
+        "bytes_sha256": "3e7d50eaf71a34dfb466099b629869f948e8c8329e2f19e41cff57b5c5551974",
+        "semantic_sha256": "ae92643c992a0767a143998efe5b6e51d8ebdac835a23b5c7e0359f080a2b119",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/TikTok.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Global-Services/TikTok.list",
+    "https://raw.githubusercontent.com/Semporia/Quantumult-X/master/Filter/TikTok.list"
+  ]
+}

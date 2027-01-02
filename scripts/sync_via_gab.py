@@ -2,7 +2,7 @@
 """通过 GoAndBypassCloudflare(/turnstile) 自动过 Turnstile → 抓 magicrule 规则清单。
 用法: sync_via_gab.py [--gab http://100.110.190.59:8191] [--sync /var/minis/mounts/Scripting/bm7-sync]
 """
-import json, os, ssl, sys, time, urllib.parse, urllib.request, http.cookiejar, argparse
+import json, os, ssl, sys, time, urllib.parse, urllib.request, http.cookiejar, argparse, subprocess
 
 SITE = "https://magicrule.pages.dev"
 SITEKEY = "0x4AAAAAAGWiY3lCyI6yeaNI"
@@ -38,9 +38,12 @@ def main():
     op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(cj))
 
     def solve():
-        q = urllib.parse.urlencode({"url": SITE + "/", "sitekey": SITEKEY})
+        q = urllib.parse.urlencode({"url": SITE + "/", "sitekey": SITEKEY, "action": "rule_manifest"})
         last = ""
         for attempt in range(1, 9):
+            # 复用的浏览器解不出 Turnstile（实测每次都失败），重启 GAB 用全新实例（约 7 秒出 token）
+            subprocess.call(["/bin/sh", os.path.expanduser("~/gab-setup/restart-gab.sh")],
+                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
             try:
                 r = json.load(urllib.request.urlopen(f"{a.gab}/turnstile?{q}", timeout=180))
                 tok = r.get("token") or r.get("turnstile_token") or ""

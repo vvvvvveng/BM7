@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-12-29T08:16:24.101601+00:00",
+  "client": "Stash",
+  "rule": "GitHub",
+  "rule_updated_at": "2026-12-29T16:16:23+08:00",
+  "source_rule_updated_at": "2026-12-29T08:15:08.071464+00:00",
+  "type_counts": {
+    "DOMAIN": 33,
+    "DOMAIN-KEYWORD": 1,
+    "DOMAIN-REGEX": 1,
+    "DOMAIN-SUFFIX": 40
+  },
+  "total_line_count": 75,
+  "artifacts": [
+    {
+      "key": "classical",
+      "label": "classical",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/GitHub_classical_743ad9492d221aff.yaml",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-29T16:16:23+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "5d5f5051c4c7566a3b36e2aef5e64efb2ac576e90dd178a61e68d4b9645c15ab",
+        "bytes_sha256": "7129fed494999ac388a1ef9c904d3a40e2259e34dd637867fb144405ae610eba",
+        "semantic_sha256": "5b5685c2125143b254158fcab7ce5cf5f18b35eefb9d3cbecfc03a973a0d57fb",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "domain",
+      "label": "domain",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/GitHub_domain_181db151adcb7fed.yaml",
+      "binary": false,
+      "role": "domain",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-29T16:16:22+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "32084bbec0fd901106c99b3284ae0b175e233c818b59735e5ba0886cf9ab700e",
+        "bytes_sha256": "09188eaa87086da55d7f4702e504bf246f46fc49ee193738b7c1ead688ca6432",
+        "semantic_sha256": "62bb7c75a2e8c0bf63857e328f90d853dc8ee09f33e932a3f16139c6d6319905",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    },
+    {
+      "key": "classical-rest",
+      "label": "classical-rest",
+      "ext": "yaml",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/GitHub_classical-rest_09673c97a5d66486.yaml",
+      "binary": false,
+      "role": "rule-set",
+      "recommended": false,
+      "empty": false,
+      "updated_at": "2026-12-29T16:16:23+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "677785f0dbe80302868a6fb0faa23fb8aca260fc973ca6af98909d5e7f70a11f",
+        "bytes_sha256": "0bc4c7aaf85281edcef28cfe54be8a761c71e7a5f05ccae0913f7ccc1ff83539",
+        "semantic_sha256": "f0ade4b3a470b097f9558f15fddad7c3499b7dad402d8c465ab452bc4d625145",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Ruleset/Github.list",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Github.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Github.list"
+  ]
+}

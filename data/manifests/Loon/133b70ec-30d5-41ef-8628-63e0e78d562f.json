@@ -1,0 +1,41 @@
+{
+  "generated_at": "2026-12-16T04:54:07.814388+00:00",
+  "client": "Loon",
+  "rule": "Cloudflare",
+  "rule_updated_at": "2026-12-16T12:54:03+08:00",
+  "source_rule_updated_at": "2026-08-07T02:23:04.472836+00:00",
+  "type_counts": {
+    "DOMAIN-SUFFIX": 77,
+    "IP-CIDR": 15,
+    "IP-CIDR6": 7
+  },
+  "total_line_count": 99,
+  "artifacts": [
+    {
+      "key": "rules",
+      "label": "完整规则",
+      "ext": "list",
+      "url": "https://magicrule.pages.dev/data/_shared/artifacts/Cloudflare_rules_0b5a777a5d47686a.list",
+      "binary": false,
+      "role": "full",
+      "recommended": true,
+      "empty": false,
+      "updated_at": "2026-12-16T12:54:03+08:00",
+      "dedupe": {
+        "mode": "standard_header_normalized",
+        "fingerprint": "3454e7354f05c13abe6befc64f020698cb70005adb2fa3cecbbf0abfd8b88672",
+        "bytes_sha256": "f2765e6de61511c024e58b7447a55b2c454b0c7953376dd568a2b1b531521f57",
+        "semantic_sha256": "a53851db10679e1d6184257e484ec2de5ca36557dc50f07d62d8ebdc7dae7d30",
+        "normalized_header_lines": 4,
+        "shared": true
+      }
+    }
+  ],
+  "description": "",
+  "providers": [
+    "https://github.com/v2fly/domain-list-community",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/Clash-RuleSet-Classical/PROXY/Cloudflare.yaml",
+    "https://raw.githubusercontent.com/LM-Firefly/Rules/master/PROXY/Cloudflare.list",
+    "https://raw.githubusercontent.com/sve1r/Rules-For-Quantumult-X/develop/Rules/Services/Cloudflare.list"
+  ]
+}
