@@ -69,9 +69,9 @@ def gab_health():
 def solve_turnstile():
     """重启 GAB（复用浏览器解不出 token）后取新 token。"""
     last = ""
-    for attempt in range(1, 7):
+    for attempt in range(1, 5):
         try:
-            ssh_mac("sh ~/gab-setup/restart-gab.sh")
+            ssh_mac("sh ~/gab-setup/restart-gab.sh", timeout=60)
         except Exception as e:  # noqa
             last = f"ssh 重启失败: {e}"
         for _ in range(20):
@@ -80,7 +80,7 @@ def solve_turnstile():
             time.sleep(1)
         q = urllib.parse.urlencode({"url": SITE + "/", "sitekey": SITEKEY, "action": "rule_manifest"})
         try:
-            r = json.load(urllib.request.urlopen(f"{GAB}/turnstile?{q}", timeout=120))
+            r = json.load(urllib.request.urlopen(f"{GAB}/turnstile?{q}", timeout=75))
             tok = r.get("token") or r.get("turnstile_token") or ""
             if tok:
                 log(f"turnstile token ok (第 {attempt} 次)")
